@@ -26,3 +26,5 @@ Clickup ยังมีราคาถูกกว่าเจ้าอื่น
 
 ### ตัวอย่างการทำงาน
 ![Example](https://i.imgur.com/pPKGkEV.gif)
+
+# เลือก 
