@@ -1,5 +1,22 @@
 # Clickup
 
+### Feature
+- @mentions
+- Access Controls/Permissions
+- Activity/News Feed
+- Agile Methodologies
+- Alerts / Escalation
+- Alerts/Notifications
+- Approval Process Control
+- Assignment Management
+- Audit Trail
+- Automatic Time Capture
+- Backlog Management
+- Billable & Non-Billable Hours
+- Billing & Invoicing
+- Brainstorming
+- Budget Management
+
 ### ข้อดี
 - Clickup สามารถปรับการใช้งานได้หลากหลายตอบโจทย์ทีมแต่ละแบบได้เป็นอย่างดี ไม่ว่าจะเป็น Sales, Marketing, Software, HR หรืออื่นๆ ด้วยเทมเพลตการใช้งานที่มีตั้งแต่ใช้งานอย่างง่ายสุด Task view ไปจนถึงหน้าเทมเพลตที่มีความซับซ้อนอย่าง Gantt chart, Acvitities
 - Clickup มีราคาถูกกว่าเจ้าอื่นในท้องตลาด มีฟังก์ชันการทำงานให้เลือกใช้เยอะ ปรับรูปแบบได้หลากหลาย และปรับแต่งให้เข้ากับรูปแบบขององค์กรได้ง่าย 
@@ -16,6 +33,24 @@
 
 
 # Notion
+
+### Feature
+- Access Controls/Permissions
+- Activity/News Feed
+- Agile Methodologies
+- Brainstorming
+- Budget Management
+- Calendar Management
+- Cataloging/Categorization
+- Collaboration Tools
+- Communication Management
+- Contact Management
+- Content Management
+- Create Subtasks
+- Customizable Dashboard
+- Customizable Templates
+- Data Import/Export
+
 ### ข้อดี
 - สามารถเชื่อมต่อกับ Platform อื่นๆได้เช่น Slack, Invision, Github 
 - มีฟีเจอร์การใช้งานที่หลากหลายเช่น Daily Planner, To Do List , Project Review และอื่นๆ
@@ -30,6 +65,22 @@
 
 
 # Asana
+
+### Feature
+- Agile Methodologies
+- Budget Management
+- Client Portal
+- Collaboration Tools
+- Cost-to-Completion Tracking
+- Customizable Templates
+- Gantt/Timeline View
+- Idea Management
+- Kanban Board
+- Milestone Tracking
+- Resource Management
+- Time & Expense Tracking
+- Traditional Methodologies
+
 ### ข้อดี
 - สามารถทำงานร่วมกับ Slack, Google Drive, Zapier, Mailchimp และอื่น ๆ
 - สามารถแชทคุยกันได้
@@ -45,6 +96,24 @@
 [![image](https://contentshifu.com/wp-content/uploads/2017/11/Multi-Home-1024x551.gif)](https://www.youtube.com/watch?v=nAIYQAkfAU8&t)
 
 # Trello
+
+### Feature
+- Access Controls/Permissions
+- Activity/News Feed
+- Agile Methodologies
+- Alerts/Notifications
+- Assignment Management
+- Backlog Management
+- Billing & Invoicing
+- Brainstorming
+- Budget Management
+- Business Process Automation
+- Calendar Management
+- Client Management
+- Client Portal
+- Collaboration Tools
+- Commenting/Notes
+
 ### ข้อดี
   - ใช้งานได้ง่าย เข้าใจได้เร็ว
   - เหมาะสำหรับโปรเจ็คที่มีขนาดไม่ใหญ่มาก
@@ -62,4 +131,6 @@
 
 ***
 
-# เลือก 
+# เลือก Trello
+
+เพราะ 
