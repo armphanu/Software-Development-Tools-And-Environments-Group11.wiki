@@ -1,6 +1,6 @@
 # Clickup
 
-### Feature
+### Features
 - @mentions
 - Access Controls/Permissions
 - Activity/News Feed
@@ -34,7 +34,7 @@
 
 # Notion
 
-### Feature
+### Features
 - Access Controls/Permissions
 - Activity/News Feed
 - Agile Methodologies
@@ -66,7 +66,7 @@
 
 # Asana
 
-### Feature
+### Features
 - Agile Methodologies
 - Budget Management
 - Client Portal
@@ -97,7 +97,7 @@
 
 # Trello
 
-### Feature
+### Features
 - Access Controls/Permissions
 - Activity/News Feed
 - Agile Methodologies
@@ -133,4 +133,4 @@
 
 # เลือก Trello
 
-เพราะ 
+เพราะ ใช้งานง่ายไม่ซับซ้อน ใช้ได้สําหรับทีมทุกขนาด ได้รับความไว้วางใจนับล้านทั่วโลก มี Features ที่เพียงพอต่อการทำงาน
