@@ -1,3 +1,15 @@
 Welcome to the Software-Development-Tools-And-Environments-Group11 wiki!
 
 * [Week 1 : Project Management tools](https://github.com/armphanu/Software-Development-Tools-And-Environments-Group11/wiki/Project-Management-Tools)
+
+
+
+
+### Our Team
+| รหัสนักศึกษา | ชื่อ - นามสกุล |
+| --- | --- |
+| 62070080 | ธนวัฒน์ เนื่องรัศมี |
+| 62070143 | ภคิน เลิศพรสุขสวัสดิ์ |
+| 62070149 | ภานุพงศ์ จันทร์เล็ก |
+| 62070156 | มนัสวี พึ่งสุนทรบัตร์ |
+| 62070193 | นายสหพล ปั้นแตง |
