@@ -12,7 +12,7 @@
 - ไม่สามารถ Export หน้า Dashboard เป็นไฟล์ออกไปได้
 
 ### ตัวอย่างการใช้งาน
-[video ตัวอย่างการใช้งาน](https://youtu.be/f-ycgPD0Tok)
+[![image](https://www.img.in.th/images/7c9275e9a06ab258ebac6a93f4d6325f.png)](https://youtu.be/f-ycgPD0Tok)
 
 
 # Notion
