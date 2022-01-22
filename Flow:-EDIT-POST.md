@@ -1,5 +1,5 @@
 * ### User flow
-   ![User flow](https://www.img.in.th/images/36bc949339adbc2d931d49e2c7dfd6e5.png)
+   ![User flow](https://www.img.in.th/images/0c117d31f691bce56a6156f6ef4f05e1.png)
 
 * ### UI flow
    ![ui flow](https://www.img.in.th/images/c48dbd6a53330b67877ede7b6ae38a1e.png)
