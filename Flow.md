@@ -1,5 +1,5 @@
 ## Flow
-* [EditProfile](https://github.com/armphanu/Software-Development-Tools-And-Environments-Group11/wiki/Profile)
+* [EditProfile](https://github.com/armphanu/Software-Development-Tools-And-Environments-Group11/wiki/EditProfile)
 * [Follow](https://github.com/armphanu/Software-Development-Tools-And-Environments-Group11/wiki/Follow)
 * [Search](https://github.com/armphanu/Software-Development-Tools-And-Environments-Group11/wiki/Search)
 * [Chat](https://github.com/armphanu/Software-Development-Tools-And-Environments-Group11/wiki/Chat)
