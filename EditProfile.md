@@ -7,7 +7,7 @@
 
 * ### Acceptance test
    | case no | case name | case description | input : title (0 < length <= 50) | input : description (optional)| input : picture (optional)| expected result |
-   | ---------------- | ------------- | ------------- | ------------------| ------------- | ------------- |  ------------- |
+   | ---------------- | ------------- | ------------- | ------------------ | ------------- | ------------- |  ------------- |
    | 1  | edit success  | edit success|อยากลดน้ำหนักทำยังไงดี|||edit post show on home page|
    | 2  | edit success  | edit success|อยากลดน้ำหนักภายใน 30 วัน|ขอข้อมูลดีๆด้วยครับ||edit post show on home page|
    | 3  | edit success  | edit success|อยากลดน้ำหนักง่ายๆภายใน 10 วัน||https://familydoctor.org/wp-content/uploads/2016/11/exercise-705x370.jpg|edit post show on home page|
