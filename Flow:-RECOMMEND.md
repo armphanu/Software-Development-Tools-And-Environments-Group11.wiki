@@ -8,3 +8,6 @@
    | 1  | show success | show success| ขึ้นโชว์หน้า recommend |
    | 2  | show fail | กดปุ่ม recommed | ไม่มีอะไรขึ้นเลยในหน้า recommend |
 
+* ### Technical
+  ### Frontend
+  ![ui flow](https://www.img.in.th/images/397e9da409a7cc68172f89f97f39b352.png)
