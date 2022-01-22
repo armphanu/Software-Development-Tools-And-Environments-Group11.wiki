@@ -1,4 +1,3 @@
-# Flow: EDIT POST
 * ### User flow
    ![User flow](https://www.img.in.th/images/36bc949339adbc2d931d49e2c7dfd6e5.png)
 
