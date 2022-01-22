@@ -1,7 +1,7 @@
 * ### User flow
    ![User flow](https://www.img.in.th/images/06a77482f65a303aae05fe9ec8942e9a.png)
 * ### UI flow
-   ![ui flow](https://www.img.in.th/images/d828e4b2e157c07385d2c4b6162a4bc7.png)
+   ![ui flow](https://www.img.in.th/images/8a6790045e9d41da23d570026867e5ce.png)
 
 * ### Acceptance test
    | case no | case name | case description |input : title (0 < length <= 50)| input : description (optional)| input : picture (optional)| expected result |
