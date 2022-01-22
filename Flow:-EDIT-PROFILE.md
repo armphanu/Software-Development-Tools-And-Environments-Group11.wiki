@@ -26,3 +26,9 @@
    | 18  |edit fail|ไม่ใส่ username และ password|||||||alert message :: please fill password and username|
    | 19  |edit fail|ไม่ใส่ password|Patty||||||alert message :: please fill password|
    | 20  |edit fail|ไม่ใส่ username||HjKrm_24|||||alert message :: please fill username|
+
+* ### Technical
+  ### Frontend
+  ![ui flow](https://www.img.in.th/images/c2dc898eecf0216d771530a852253ef9.png)
+  ### Backend
+  ![ui flow](https://www.img.in.th/images/7db16400106d1709ae9ec88eae7921b9.png)
