@@ -11,4 +11,9 @@
    | 4  | create fail  ||11|50||error message :: 1week only have 7 days|
    | 5  | create  fail  |เลือก schedule นอกเหนือจากที่กำหนด|8|||error message :: schedule only have 1-7 options|
 
+* ### Technical
+  ### Frontend
+  ![ui flow](https://www.img.in.th/images/9d6e4c199958c50ff81f9a592edf86cd.png)
+  ### Backend
+  ![ui flow](https://www.img.in.th/images/75a47f27c4d02b2a8c9818407a5080e6.png)
   
