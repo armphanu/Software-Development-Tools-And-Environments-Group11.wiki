@@ -1,5 +1,5 @@
 * ### User flow
-   ![User flow](https://www.img.in.th/images/01d93cce8cf87ec6881eed915f61a54f.png)
+   ![User flow](https://www.img.in.th/images/07bd487a8dd2e1cf8667485669ee7b04.png)
 * ### UI flow
 
 * ### Acceptance test
