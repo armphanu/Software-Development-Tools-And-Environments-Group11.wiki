@@ -1,7 +1,7 @@
 * ### User flow
    ![User flow](https://www.img.in.th/images/7c161473d1c883ff3c7dcb435db499ac.png)
 * ### UI flow
-
+   ![ui flow](https://www.img.in.th/images/bbf33018ad8a4be5c2efe6bb51b359e1.png)
 * ### Acceptance test
    | case no | case name | case description | input : select schedule (option select this or custom) (select 1-7) | input : day per week(0-7)| input : min per day| expected result |
    | ---------------- | ------------- | -------------------------- | ------------------| ------------- | ------------- |  ------------- |
