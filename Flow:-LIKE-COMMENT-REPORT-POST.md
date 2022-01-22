@@ -8,3 +8,7 @@
    | 1  | comment success | comment success |cool!! | แสดงcommentในโพส |
    | 2  | like success | like success || โชว์ว่าlikeแล้ว + จำนวนlikeเพิ่มขึ้น |
    | 3  | report success | report success || alert message: done |
+  ### Frontend
+  ![ui flow](https://www.img.in.th/images/90489882a3b226bde0d508ed0b6da441.png)
+  ### Backend
+  ![ui flow](https://www.img.in.th/images/a94fc594633ca9db2f0929a482dd9bfa.png)
