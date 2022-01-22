@@ -6,4 +6,4 @@
 * [Flow: EditPost](https://github.com/armphanu/Software-Development-Tools-And-Environments-Group11/wiki/Editpost)
 * [Flow: Like/Comment/Report_Post](https://github.com/armphanu/Software-Development-Tools-And-Environments-Group11/wiki/Like_Comment_Repost-Post)
 * [Flow: CreateSchedule](https://github.com/armphanu/Software-Development-Tools-And-Environments-Group11/wiki/Timetable)
-* [Flow: Recommend](https://github.com/armphanu/Software-Development-Tools-And-Environments-Group11/wiki/Recommend)
+* [Flow: Recommend](https://github.com/armphanu/Software-Development-Tools-And-Environments-Group11/wiki/Flow:-RECOMMEND)
