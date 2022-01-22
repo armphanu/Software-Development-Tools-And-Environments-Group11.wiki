@@ -5,7 +5,7 @@
 
 * ### Acceptance test
 | case no | case name | case description | input : select schedule (option select this or custom) (select 1-7) | input : day per week(0-7)| input : min per day| expected result |
-| ---------------- | ------------- | ----------------------------------- | ------------------| ------------- | ------------- |  ------------- |
+| ---------------- | ------------- | -------------------------- | ------------------| ------------- | ------------- |  ------------- |
 | 1  | create fail  | ไม่เลือกอะไรเลย ||||error message : : please set your schedule|
 | 2  | create fail  | เลือกเวลาเกินความเป็นจริง ||5|2000|error message :: 1 day only have 1440 min|
 | 3  | create success  | create success by select schedule |5|||table of schedule|
