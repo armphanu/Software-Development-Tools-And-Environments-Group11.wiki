@@ -1,4 +1,3 @@
-# Flow: CREATE POST
 * ### User flow
    ![User flow](https://www.img.in.th/images/06a77482f65a303aae05fe9ec8942e9a.png)
 * ### UI flow
