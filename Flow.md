@@ -1,7 +1,7 @@
 * [Flow: EditProfile](https://github.com/armphanu/Software-Development-Tools-And-Environments-Group11/wiki/Flow:-EDIT-PROFILE)
 * [Flow: Search](https://github.com/armphanu/Software-Development-Tools-And-Environments-Group11/wiki/Flow:-SEARCH-POST-OR-USER)
 * [Flow: Follow](https://github.com/armphanu/Software-Development-Tools-And-Environments-Group11/wiki/Flow:-FOLLOW-USER)
-* [Flow: Chat](https://github.com/armphanu/Software-Development-Tools-And-Environments-Group11/wiki/FLOW:-CHAT)
+* [Flow: Chat](https://github.com/armphanu/Software-Development-Tools-And-Environments-Group11/wiki/Flow:-CHAT)
 * [Flow: CreatePost](https://github.com/armphanu/Software-Development-Tools-And-Environments-Group11/wiki/Flow:-CREATE-POST)
 * [Flow: EditPost](https://github.com/armphanu/Software-Development-Tools-And-Environments-Group11/wiki/Flow:-EDIT-POST)
 * [Flow: Like/Comment/Report_Post](https://github.com/armphanu/Software-Development-Tools-And-Environments-Group11/wiki/Like_Comment_Repost-Post)
