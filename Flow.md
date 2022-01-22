@@ -6,3 +6,5 @@
 * [CreatePost](https://github.com/armphanu/Software-Development-Tools-And-Environments-Group11/wiki/CreatePost)
 * [EditPost](https://github.com/armphanu/Software-Development-Tools-And-Environments-Group11/wiki/Editpost)
 * [Schedule](https://github.com/armphanu/Software-Development-Tools-And-Environments-Group11/wiki/Timetable)
+* [Like/Comment/ReportPost](https://github.com/armphanu/Software-Development-Tools-And-Environments-Group11/wiki/Like_Comment_Repost-Post)
+* [Recommend](https://github.com/armphanu/Software-Development-Tools-And-Environments-Group11/wiki/Recommend)
