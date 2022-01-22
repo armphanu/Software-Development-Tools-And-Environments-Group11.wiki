@@ -4,8 +4,8 @@
 * ### UI flow
 
 * ### Acceptance test
-| case no | case name | case description | input : title (0 < length <= 50) | input : description (optional)| input : picture (optional)| expected result | test result |
-| ---------------- | ------------- | ------------- | ------------------| ------------- | ------------- |  ------------- |  ------------- |
+| case no | case name | case description | input : title (0 < length <= 50) | input : description (optional)| input : picture (optional)| expected result |
+| ---------------- | ------------- | ------------- | ------------------| ------------- | ------------- |  ------------- |
 | 1  | create success  | create success|วิธีออกกำลังกายแบบง่าย|ขอวิธีออกกำลังกายแบบง่าย||โชว์หน้าHomepage และโชว์โพสที่พึ่งสร้าง|
 | 2  | create success  | create success|วิธีออกกำลังกายแบบง่าย||https://png.pngtree.com/element_our/20190603/ourlarge/pngtree-doing-exercise-cartoon-illustration-image_1427879.jpg|โชว์หน้าHomepage และโชว์โพสที่พึ่งสร้าง|
 | 3  | create success  | create success|วิธีการลดน้ำหนัก|||โชว์หน้าHomepage และโชว์โพสที่พึ่งสร้าง|
