@@ -7,4 +7,7 @@
    | --- | --- | --- | ---|
    | 1  | follow success | กดปุ่ม follow  | เปลี่ยนสถานะคนที่กด follow เป็น followed |
    | 2  | follow fail | กดปุ่ม recommed | ไม่เปลี่ยนสถานะคนที่กด follow เป็น followed |
-
+  ### Frontend
+  ![ui flow](https://www.img.in.th/images/8848084c78c9be327341f46ad82ce051.png)
+  ### Backend
+  ![ui flow](https://www.img.in.th/images/d03f0507a35b459c73144cd2d82f3a3f.png)
