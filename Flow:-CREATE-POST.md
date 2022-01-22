@@ -13,5 +13,11 @@
    | 5  | create fail  |ไม่ใส่title||อยากลดความอ้วนภาบใน1วันครับพี่ๆ||alert message : Please fill the title|
    | 6  | create fail  |ใส่title เกิน 50 ตัวอักษร|อยากถามกำลังใจจากเพื่อนๆที่เพิ่งเริ่มออกกำลังกายหน่อยค่ะ ออกกำลังกายเพื่ออะไรกันบ้างคะ|||alert message : More than 50 characters|
    | 7  | create fail  |พิมพ์ spacebar ที่ title อย่างเดียว|" "|วิธีออกกำลังกาย||alert message: Please fill the title|
+* ### Technical
+  ### Frontend
+  ![ui flow](https://www.img.in.th/images/20331005489d528e5592b486a000d067.png)
+  ### Backend
+  ![ui flow](https://www.img.in.th/images/827a49e0293d40bfbc55e9f2311b18d4.png)
+
   
 
