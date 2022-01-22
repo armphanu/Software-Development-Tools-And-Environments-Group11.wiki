@@ -1,4 +1,3 @@
-# Flow: SEARCH POST OR USER
 * ### User flow
    ![User flow](https://www.img.in.th/images/8aeeb47d3ae254f405b0d11c5fa962a2.png)
 * ### UI flow
