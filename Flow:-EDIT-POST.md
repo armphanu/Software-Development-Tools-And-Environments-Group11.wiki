@@ -17,4 +17,11 @@
    | 8  | delete success  |กดปุ่ม ลบโพส||||post gone|
    | 9  | delete fail  |cannot delete post||||post not delete|
 
+* ### Technical
+  ### Frontend
+  ![ui flow](https://www.img.in.th/images/414840b7616f327be4bef7f64105d084.png)
+  ### Backend
+  ![ui flow](https://www.img.in.th/images/6d978b4fbe802aa0176f2a46235db5c8.png)
+
+
 
