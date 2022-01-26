@@ -7,7 +7,10 @@
    > * ผู้ใช้ทำการกดหัวใจที่ด้านล่างโพสเพื่อกดถูกใจโพส
    > * ผู้ใช้ทำการกรอกข้อความที่ต้องการส่งด้านล่างโพสเพื่อโต้ตอบโพสด้วยข้อความและกดรูปจดหมายเพื่อส่ง
 * ### UI flow
-   ![ui flow](https://www.img.in.th/images/0acb30bcca353875d226e917aa6c725d.png)
+   ### Home Page
+   ![ui flow](https://www.img.in.th/images/fbdc8860b6fc58a37befa97de1765c64.png)
+   ### Post Information Page
+   ![ui flow](https://www.img.in.th/images/0fc9107c86cde29b039cee9a93fd8ff7.png)
 * ### Acceptance test
    | case no | case name | case description | input description (optional) | expected result |
    | --- | --- | --- | ---| -- |
