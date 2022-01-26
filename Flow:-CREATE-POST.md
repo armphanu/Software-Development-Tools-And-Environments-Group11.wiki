@@ -23,7 +23,7 @@
    | 7  | create fail  |พิมพ์ spacebar ที่ title อย่างเดียว|" "|วิธีออกกำลังกาย||alert message: Please fill the title|
 * ### Technical
   ### Frontend
-  ![ui flow](https://www.img.in.th/images/20331005489d528e5592b486a000d067.png)
+  ![ui flow](https://www.img.in.th/images/f36e6d0bdb1ba4c2163a0b52c9d6712f.png)
   ### Backend
   ![ui flow](https://www.img.in.th/images/f3837142db14d3293fa10ba697a82dad.png)
   ### ประกอบด้วย api 1 ตัวคือ Create post API
