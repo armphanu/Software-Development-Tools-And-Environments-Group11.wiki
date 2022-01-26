@@ -3,6 +3,8 @@
 
 * ### UI flow
    ![ui flow](https://www.img.in.th/images/c48dbd6a53330b67877ede7b6ae38a1e.png)
+   ### Profile Page
+   ![ui flow](https://www.img.in.th/images/f0bebb4bbdc2690dbd2c39da30122ea0.png)
 
 * ### Acceptance test
    | case no | case name | case description | input : title (0 < length <= 50) | input : description (optional)| input : picture (optional)| expected result |
