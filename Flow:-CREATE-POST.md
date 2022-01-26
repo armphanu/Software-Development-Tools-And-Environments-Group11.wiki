@@ -24,6 +24,14 @@
 * ### Technical
   ### Frontend
   ![ui flow](https://www.img.in.th/images/f36e6d0bdb1ba4c2163a0b52c9d6712f.png)
+  ### พัฒนาโดยใช้ vue
+   ### Home.js (หน้า Home)
+       หน้า home ในflowของ create post ส่วนประกอบหลักๆจะมีhearderที่มีlogoของเว็ป body ที่มีหัวข้อของโพสที่userแต่ละคนโพสไว้
+       right-menu มีปุ่มเพื่อกดไปยังหน้า createpost
+   ### CreatePost.js (หน้าสร้างโพส)
+       หน้าสร้างโพสส่วนที่ต้องทำคือ body ที่มี textinput ให้ใส่หัวข้อโพส textfield ให้ใส่รายละเอียด button 3ปุ่ม ได้แก่
+       1.ปุ่มสำหรับเพิ่มรูปภาพประกอบ 2.ปุ่มสำหรับกดยืนยันการสร้าโพส 3.ปุ่มสำหรับยกเลิกการสร้างโพส 
+    
   ### Backend
   ![ui flow](https://www.img.in.th/images/f3837142db14d3293fa10ba697a82dad.png)
   ### ประกอบด้วย api 1 ตัวคือ Create post API
