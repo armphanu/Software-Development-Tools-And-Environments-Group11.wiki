@@ -6,7 +6,10 @@
    > * ผู้ใข้ทำการเขียนรายละเอียดที่ต้องการจะโพสลงไปสิ่งที่สามารถใส่ได้ ได้แก่ 1. หัวข้อ 2. รายละเอียด 3. รูปภาพประกอบ
    > * เมื่อใส่ข้อมูลเสร็จสิ้นผู้ใช้ทำการกดปุ่มสร้างโพสและกับไปยังหน้าหลักจะสังเกตุเห็นโพสที่เราสร้างขึ้นมาใหม่ได้ที่หน้าหลัก
 * ### UI flow
-   ![ui flow](https://www.img.in.th/images/8a6790045e9d41da23d570026867e5ce.png)
+   ### Home Page
+   ![Home Page](https://www.img.in.th/images/fbdc8860b6fc58a37befa97de1765c64.png)
+   ### Create Post Page
+   ![Create Post Page](https://www.img.in.th/images/dbba14df253568c78f98b270f7a363e8.png)
 
 * ### Acceptance test
    | case no | case name | case description |input : title (0 < length <= 50)| input : description (optional)| input : picture (optional)| expected result |
