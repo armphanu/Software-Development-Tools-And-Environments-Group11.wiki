@@ -26,6 +26,28 @@
   ![ui flow](https://www.img.in.th/images/20331005489d528e5592b486a000d067.png)
   ### Backend
   ![ui flow](https://www.img.in.th/images/827a49e0293d40bfbc55e9f2311b18d4.png)
+  ### ประกอบด้วย api 1 ตัวคือ Create post API
+  * endpoint = /post/create
+  * request METHOD = POST 
+  * request body ในรูปแบบ JSON 
+
+
+  ```javascript
+  {
+   'title' : 'ลดน้ำหนักอย่างไรให้มีประสิทธิภาพ',
+   'description': 'ช่วยแนะนำวิธีลดน้ำหนักอย่างมีประสิทธิภาพหน่อยครับ',
+   'picture':[image1, image2, image3]
+  }
+  ```
+  * response ในรูปแบบ JSON
+  ```javascript
+  {
+   'status' : '200 OK',
+   'response': 'Create Post Sucess'
+  }
+  ```
+  * พัฒนาโดยใช้ node.js
+  ### DATABASE
 
   
 
