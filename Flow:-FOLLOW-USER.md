@@ -7,7 +7,12 @@
    > * ผู้ใช้กดเข้าไปยังโปรไฟล์ที่ต้องการติดตาม
    > * ผู้ใช้กดปุ่มติดตามภายในหน้าโปรไฟล์ของบุคคลที่เลือก
 * ### UI flow
-   ![ui flow](https://www.img.in.th/images/e1c72947c1a948137cd6f507eadee31a.png)
+   ### Home page
+   ![ui flow](https://www.img.in.th/images/fbdc8860b6fc58a37befa97de1765c64.png)
+   ### Search Page
+   ![ui flow](https://www.img.in.th/images/fbdc8860b6fc58a37befa97de1765c64.png)
+   ### Profile Page
+   ![ui flow](https://www.img.in.th/images/93402e12326b454f1db72b438dd44366.png)
 * ### Acceptance test
    | case no | case name | case description | expected result |
    | --- | --- | --- | ---|
