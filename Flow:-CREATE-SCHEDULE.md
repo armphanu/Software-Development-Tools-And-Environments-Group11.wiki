@@ -5,7 +5,10 @@
    > * ผู้ใช้กดปุ่มจัดการตารางเวลาเพื่อเข้าสู่หน้าตารางเวลาออกกำลังกาย
    > * ผู้ใช้สามารถเลือกได้ว่าจะจัดตารางเวลาตามที่เว็บไซต์กำหนดหรือต้องการจัดการเวลาด้วยตนเอง
 * ### UI flow
-   ![ui flow](https://www.img.in.th/images/bbf33018ad8a4be5c2efe6bb51b359e1.png)
+   ### Home Page
+   ![ui flow](https://www.img.in.th/images/fbdc8860b6fc58a37befa97de1765c64.png)
+   ### Shedule Page 
+   ![ui flow](https://www.img.in.th/images/a97aa750d08053c09a03107c041fd880.png)
 * ### Acceptance test
    | case no | case name | case description | input : select schedule (option select this or custom) (select 1-7) | input : day per week(0-7)| input : min per day| expected result |
    | ---------------- | ------------- | -------------------------- | ------------------| ------------- | ------------- |  ------------- |
