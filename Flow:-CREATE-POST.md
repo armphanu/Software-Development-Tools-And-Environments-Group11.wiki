@@ -49,6 +49,26 @@
   * พัฒนาโดยใช้ node.js
   ### DATABASE
   * ใช้ mongoDB ในการเก็บข้อมูล
+  * document ที่ใช้ในflowนี้มี 1 document คือ post document
+  > ตัวอย่าง post document
+   ```javascript
+   {
+    "_id": {
+         "$oid": "61b4ac548c67b0cc88c94708"
+     },
+    'title': 'ลดน้ำหนักอย่างไรให้มีประสิทธิภาพ',
+    'description': 'ช่วยแนะนำวิธีลดน้ำหนักอย่างมีประสิทธิภาพหน่อยครับ',
+    'image' : [image1, image2, image3]
+   },
+   {
+    "_id": {
+         "$oid": "61b4ac548c67b0cc88c94709"
+     },
+    'title': 'เพื่อนๆมีวิธีลดน้ำหนักกันยังไงบ้างครับ',
+    'description': 'ผมลดน้ำหนักยังไงก็น้ำหนักเท่าเดิมครับ',
+    'image' : [image1, image2, image3]
+   }
+   ```
 
   
 
