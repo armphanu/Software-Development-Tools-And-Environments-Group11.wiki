@@ -1,5 +1,8 @@
+` Recommend เป็นfeature แนะนำ user เกี่ยวกับการออกกำลังกายในเบื้องต้นหรือคำแนะนำต่างๆ `
 * ### User flow
    ![User flow](https://www.img.in.th/images/09d1698698c81b2c41ed6e7f02668572.png)
+   > * ผู้ใช้เข้าสู่ระบบมายังหน้าหลัก
+   > * ผู้ใช้กดปุ่มคำแนะนำเพื่อเข้าสู่หน้าแนะนำ
 * ### UI flow
    ![ui flow](https://www.img.in.th/images/6048f54cfd4e6ded2cb5ab1707643ad3.png)
 * ### Acceptance test
