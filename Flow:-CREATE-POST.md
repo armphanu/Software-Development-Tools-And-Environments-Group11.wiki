@@ -50,7 +50,8 @@
   ### DATABASE
   * ใช้ mongoDB ในการเก็บข้อมูล
   * document ที่ใช้ในflowนี้มี 1 document คือ post document
-  > ตัวอย่าง post document
+
+  ` ตัวอย่าง post document `
    ```javascript
    {
     "_id": {
