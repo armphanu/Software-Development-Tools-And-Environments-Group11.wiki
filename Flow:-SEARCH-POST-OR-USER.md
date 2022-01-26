@@ -5,7 +5,10 @@
    > * ผู้ใช้กดแถบบาร์ด้านบนเพื่อพิมหัวข้อโพสหรือชื่อบุคคลที่ต้องการค้นหา
    > * เมื่อใส่ข้อมูลเสร็จสิ้นผู้ใช้ทำการกดปุ่มยืนยันหน้าหลักจะทำการแสดงผลบุคคลและโพสที่ค้นหาโดยสามารถเลือกประเภทเฉพาะได้ผ่านทางแถบด้านซ้ายบน
 * ### UI flow
-   ![ui flow](https://www.img.in.th/images/c46582bcf84681ef599cf1bfcf15263f.png)
+   ### Home Page
+   ![ui flow](https://www.img.in.th/images/fbdc8860b6fc58a37befa97de1765c64.png)
+   ### Search Page
+   ![ui flow](https://www.img.in.th/images/fbdc8860b6fc58a37befa97de1765c64.png)
 
 * ### Acceptance test
    | case no | case name | case description |input : username or title | expected result |
