@@ -7,9 +7,12 @@
    > * เมื่อผู้ใช้เลือกแก้ไขโพสหลังจากที่ผู้ใช้กรอกข้อมูลที่ต้องการแก้ไขเสร็จและกดยืนยันระบบจะพาไปยังหน้าหลักพร้อมโพสที่ได้รับการแก้ไข
    > * เมื่อผู้ใช้เลือกลบโพสและกดยืนยันระบบจะพาไปยังหน้าหลักพร้อมลบโพสที่ต้องการ
 * ### UI flow
-   ![ui flow](https://www.img.in.th/images/c48dbd6a53330b67877ede7b6ae38a1e.png)
+   ### Home Page
+   ![ui flow](https://www.img.in.th/images/fbdc8860b6fc58a37befa97de1765c64.png)
    ### Profile Page
-   ![ui flow](https://www.img.in.th/images/f0bebb4bbdc2690dbd2c39da30122ea0.png)
+   ![ui flow](https://www.img.in.th/images/93402e12326b454f1db72b438dd44366.png)
+   ### Edit Post Page
+   ![ui flow](https://www.img.in.th/images/dbba14df253568c78f98b270f7a363e8.png)
 
 * ### Acceptance test
    | case no | case name | case description | input : title (0 < length <= 50) | input : description (optional)| input : picture (optional)| expected result |
