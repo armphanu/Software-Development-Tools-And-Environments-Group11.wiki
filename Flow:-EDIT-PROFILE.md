@@ -1,3 +1,4 @@
+` Edit Post เป็นfeature สำหรับ user ที่ต้องการแก้ไขโพสพูดคุยหรือสอบถามเกี่ยวกับการออกกำลังกายกับสมาชิกภายในเว็ป `
 * ### User flow
    ![User flow](https://www.img.in.th/images/c349be60229261a6ac461de5f98dad51.png)
 * ### UI flow
