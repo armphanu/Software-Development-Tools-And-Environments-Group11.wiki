@@ -29,9 +29,9 @@
 
 * ### Technical
   ### Frontend
-  ![ui flow](https://www.img.in.th/images/414840b7616f327be4bef7f64105d084.png)
+  ![frontend](https://www.img.in.th/images/c5aba17c6d23bc6e285f92c3ab0a8fa7.png)
   ### Backend
-  ![ui flow](https://www.img.in.th/images/6d978b4fbe802aa0176f2a46235db5c8.png)
+  ![backend](https://www.img.in.th/images/6d978b4fbe802aa0176f2a46235db5c8.png)
 
 
 
