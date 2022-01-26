@@ -6,7 +6,12 @@
    > * ผู้ใช้กดปุ่มแก้ไขโปรไฟล์เพื่อเปิดหน้าแก้ไขโปรไฟล์และแก้ไขข้อมูลที่ตนต้องการลงไป
    > * เมื่อใส่ข้อมูลเสร็จสิ้นผู้ใช้ทำการกดปุ่มยืนยันและกลับมาที่หน้าโปรไฟล์พร้อมกับข้อมูลที่แก้ไขเสร็จสิ้น
 * ### UI flow
-   ![ui flow](https://www.img.in.th/images/b0a7a54a5e97b89fd02da7ec7a51b334.png)
+    ### Home Page
+   ![ui flow](https://www.img.in.th/images/fbdc8860b6fc58a37befa97de1765c64.png)
+   ### Profile Page
+   ![ui flow](https://www.img.in.th/images/93402e12326b454f1db72b438dd44366.png)
+   ### Edit Profile Page
+   ![Edit](https://www.img.in.th/images/f7e5460c5ab6e769db3484e74771b193.png)
 
 * ### Acceptance test
    | case no | case name | case description |input : username(length = 20 , English Only) |input : password (Upper, lower, special) lenght >= 8 |input : picture(optional)|input : sex (male , female , lgbtq+, -, optional)|input : weigth (number, kg, optional)|input : height ( number, cm,optional)|expected result |
