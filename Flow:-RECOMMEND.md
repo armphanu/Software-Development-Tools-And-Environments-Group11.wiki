@@ -4,7 +4,10 @@
    > * ผู้ใช้เข้าสู่ระบบมายังหน้าหลัก
    > * ผู้ใช้กดปุ่มคำแนะนำเพื่อเข้าสู่หน้าแนะนำ
 * ### UI flow
-   ![ui flow](https://www.img.in.th/images/6048f54cfd4e6ded2cb5ab1707643ad3.png)
+   ### Home Page
+   ![ui flow](https://www.img.in.th/images/fbdc8860b6fc58a37befa97de1765c64.png)
+   ### Recommend Page
+   ![ui flow](https://www.img.in.th/images/d6bd8100354c800b08a0f7ea95469c8d.png)
 * ### Acceptance test
    | case no | case name | case description | expected result |
    | --- | --- | --- | ---|
