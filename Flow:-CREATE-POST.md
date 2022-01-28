@@ -65,9 +65,22 @@
     "_id": {
          "$oid": "61b4ac548c67b0cc88c94708"
      },
+    'userId': '61b4ac548c67b0cc88c94710'
+    'like': 0,
+    'report': 0,
     'title': 'ลดน้ำหนักอย่างไรให้มีประสิทธิภาพ',
     'description': 'ช่วยแนะนำวิธีลดน้ำหนักอย่างมีประสิทธิภาพหน่อยครับ',
-    'image' : [image1, image2, image3]
+    'image' : [image1, image2, image3],
+    'comment':[
+                {
+                  'username': 'boy123',
+                  'description': 'คำแนะนำดีมากครับ'
+                },
+                {
+                  'username': 'mark_kung',
+                  'description': 'สุดยอดมากครับ'
+                }
+              ]
    },
    {
     "_id": {
