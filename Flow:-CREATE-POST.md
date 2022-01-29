@@ -34,7 +34,8 @@
     
   ### Backend
   ![ui flow](https://www.img.in.th/images/f3837142db14d3293fa10ba697a82dad.png)
-  ### ประกอบด้วย api 1 ตัวคือ Create post API
+  ### Create post API
+  > เป็นapiสำหรับเก็บข้อมูลของโพสลง database จะถูกเรียกใช้เมื่อผู้ใช้กดปุ่มยืนยันการสร้างโพส
   * endpoint = /post/create
   * request METHOD = POST 
   * request body ในรูปแบบ JSON 
@@ -65,12 +66,12 @@
     "_id": {
          "$oid": "61b4ac548c67b0cc88c94708"
      },
-    'userId': '61b4ac548c67b0cc88c94710'
-    'like': 0,
-    'report': 0,
+    'userId': '61b4ac548c67b0cc88c94710',
     'title': 'ลดน้ำหนักอย่างไรให้มีประสิทธิภาพ',
     'description': 'ช่วยแนะนำวิธีลดน้ำหนักอย่างมีประสิทธิภาพหน่อยครับ',
     'image' : [image1, image2, image3],
+    'like': 0,
+    'report': 0,
     'comment':[
                 {
                   'username': 'boy123',
@@ -86,9 +87,22 @@
     "_id": {
          "$oid": "61b4ac548c67b0cc88c94709"
      },
+    'userId': '61b4ac548c67b0cc88c94711',
     'title': 'เพื่อนๆมีวิธีลดน้ำหนักกันยังไงบ้างครับ',
     'description': 'ผมลดน้ำหนักยังไงก็น้ำหนักเท่าเดิมครับ',
-    'image' : [image1, image2, image3]
+    'image' : [image1, image2, image3],
+    'like': 0,
+    'report': 0,
+    'comment':[
+                {
+                  'username': 'boy123',
+                  'description': 'ผมมีวิธีแนะนำครับ'
+                },
+                {
+                  'username': 'mark_kung',
+                  'description': 'เยี่ยม'
+                }
+              ]
    }
    ```
 
