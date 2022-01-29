@@ -31,7 +31,27 @@
   ### Frontend
   ![frontend](https://www.img.in.th/images/c5aba17c6d23bc6e285f92c3ab0a8fa7.png)
   ### Backend
-  ![backend](https://www.img.in.th/images/6d978b4fbe802aa0176f2a46235db5c8.png)
+  ![ui flow](https://www.img.in.th/images/a8da657aeecaebbeb92fe41423957c16.png)
+  ### Edit post API
+  > เป็นapiสำหรับแก้ไขข้อมูลของโพสที่ผู้ใช้เคยโพสไปแล้ว
+  * endpoint = /post/edit
+  * request METHOD = PUT
+  * request body ในรูปแบบ JSON 
+  ```javascript
+  {
+   'title' : 'ลดน้ำหนักอย่างไรให้มีประสิทธิภาพ',
+   'description': 'ช่วยแนะนำวิธีลดน้ำหนักอย่างมีประสิทธิภาพหน่อยครับ',
+   'picture':[image1, image2, image3]
+  }
+  ```
+  * response ในรูปแบบ JSON
+  ```javascript
+  {
+   'status' : '200 OK',
+   'response': 'Edit Post Sucess'
+  }
+  ```
+  * พัฒนาโดยใช้ node.js
 
 
 
