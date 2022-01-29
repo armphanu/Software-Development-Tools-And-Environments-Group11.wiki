@@ -32,14 +32,14 @@
   ![frontend](https://www.img.in.th/images/c5aba17c6d23bc6e285f92c3ab0a8fa7.png)
 ### พัฒนาโดยใช้ vue
    ### Home.js (หน้า Home)
-       หน้า home ในflowของ create post ส่วนประกอบหลักๆจะมีhearderที่มีlogoของเว็ป body ที่มีหัวข้อของโพสที่userแต่ละคนโพสไว้
+       หน้า home ในflowของ create post ส่วนประกอบหลักๆจะมีhearderที่มีlogoของเว็ปbodyที่มีหัวข้อของโพสที่userแต่ละคนโพสไว้
  right-menu มีปุ่มเพื่อกดไปยังหน้า profile
    ### Profile.js (หน้าโปรไฟล์ของ user)
-       หน้าโปรไฟล์ของ user แต่ละคน ในส่วนของ bodyจะมี post ที่ user แต่ละคนสร้างไว้ และก็สามารถกดที่ button
+       หน้าโปรไฟล์ของuserแต่ละคนในส่วนของbodyจะมี post ที่userแต่ละคนสร้างไว้และก็สามารถกดที่ button
        ที่อยู่ตรง post และไปยังหน้า editpost ได้
    ### Editpost.js (หน้าแก้ไขโพส)
-       จะมี input เอาไว้ใส่รูปได้ มี text feild ที่เอาไว้เขียนข้อความหรือdescriptionได้ และมี button 2 ปุ่ม
-       คือ 1.ปุ่มตกลง เอาไว้ยืนยันการ edit post 2.ปุ่มยกเลิก เอาไว้ยกเลิกการ editpost
+       จะมี input เอาไว้ใส่รูปได้มี textfeild ที่เอาไว้เขียนข้อความหรือdescriptionได้และมี button 2 ปุ่ม
+       คือ 1.ปุ่มตกลง เอาไว้ยืนยันการ editpost 2.ปุ่มยกเลิก เอาไว้ยกเลิกการ editpost
 
   ### Backend
   ![ui flow](https://www.img.in.th/images/a8da657aeecaebbeb92fe41423957c16.png)
