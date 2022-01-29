@@ -19,5 +19,13 @@
    | 3  | report success | report success || alert message: done |
   ### Frontend
   ![ui flow](https://www.img.in.th/images/6db0814f52e91a3d1bb8b849d35318e1.png)
+### พัฒนาโดยใช้ vue
+   ### Home.js (หน้า Home)
+        หน้า home ในflowของ create post ส่วนประกอบหลักๆจะมีhearderที่มีlogoของเว็ป body ที่มีหัวข้อของโพส
+        ที่userแต่ละคนโพสไว้ และสามารถกดเข้าไปใน post ของแต่ละอันได้เพื่อไปยังหน้า postinformation
+   ### Postinformation.js (หน้ารายละเอียดของpostแต่ละpost)
+       หน้ารายละเอียดของpostแต่ละโพส ในส่วนของ body จะมี textfeild ให้เอาไว้ใส่ commend และมี
+       icon button 2 ปุ่มสำหรับกด like post และ report post
+
   ### Backend
   ![ui flow](https://www.img.in.th/images/a94fc594633ca9db2f0929a482dd9bfa.png)
