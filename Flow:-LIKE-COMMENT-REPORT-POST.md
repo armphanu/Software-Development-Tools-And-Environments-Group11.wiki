@@ -24,7 +24,7 @@
         หน้า home ใน flow ของ createpost ส่วนประกอบหลักๆจะมี hearder ที่มี logo ของเว็ป body ที่มีหัวข้อของโพส
         ที่ user แต่ละคนโพสไว้และสามารถกดเข้าไปใน post ของแต่ละอันได้เพื่อไปยังหน้า postinformation
    ### Postinformation.js (หน้ารายละเอียดของpost)
-       หน้ารายละเอียดของ post แต่ละโพสในส่วนของ body จะมี textfeild ให้เอาไว้ใส่ commend และมี
+       หน้ารายละเอียดของ post แต่ละโพสในส่วนของ body จะมี textfield ให้เอาไว้ใส่ commend และมี
        icon button 2 ปุ่ม สำหรับกด likepost และ reportpost
 
   ### Backend
