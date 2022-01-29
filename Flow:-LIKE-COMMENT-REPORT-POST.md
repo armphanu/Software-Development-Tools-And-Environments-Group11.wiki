@@ -28,4 +28,56 @@
        icon button 2 ปุ่ม สำหรับกด likepost และ reportpost
 
   ### Backend
-  ![ui flow](https://www.img.in.th/images/a94fc594633ca9db2f0929a482dd9bfa.png)
+  ![ui flow](https://www.img.in.th/images/e375126784a58030bebcf093919cef77.png)
+  ### Create post API
+  > เป็นapiสำหรับเเพิ่มจำนวนlike สำหรับโพสที่ถูกกดlike
+  * endpoint = /post/like/:Id
+  * parameter Id คือidของโพสที่ถูกกดlike
+  * request METHOD = PUT 
+  * response ในรูปแบบ JSON
+  ```javascript
+  {
+   'status' : '200 OK',
+   'response': 'Like Post Sucess'
+  }
+  ```
+  * พัฒนาโดยใช้ node.js
+
+  ![ui flow](https://www.img.in.th/images/eaca9b8b530706b46fef6d52625843c1.png)
+  ### Report post API
+  > เป็นapiสำหรับคนที่ต้องการรายงานโพสต่างๆ
+  * endpoint = /post/report/:Id
+  * parameter Id คือidของโพสที่ถูกกดreport
+  * request METHOD = PUT 
+  * response ในรูปแบบ JSON
+  ```javascript
+  {
+   'status' : '200 OK',
+   'response': 'Report Post Sucess'
+  }
+  ```
+  * พัฒนาโดยใช้ node.js
+
+  ![ui flow](https://www.img.in.th/images/78beb11c01a2dbfa3e54aa6b50b81b51.png)
+  ### Comment post API
+  > เป็นapiสำหรับเก็บการcomment ในแต่ละโพส
+  * endpoint = /post/comment
+  * request METHOD = PUT
+  * request body ในรูปแบบ JSON 
+
+
+  ```javascript
+  {
+   'postId' : '12345678910',
+   'description': 'ช่วยแนะนำวิธีลดน้ำหนักอย่างมีประสิทธิภาพหน่อยครับ',
+   'username':'lnwza'
+  }
+  ```
+  * response ในรูปแบบ JSON
+  ```javascript
+  {
+   'status' : '200 OK',
+   'response': 'ADD Comment Post Sucess'
+  }
+  ```
+  * พัฒนาโดยใช้ node.js
