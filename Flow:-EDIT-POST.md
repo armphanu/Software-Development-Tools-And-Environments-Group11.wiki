@@ -52,6 +52,21 @@
   }
   ```
   * พัฒนาโดยใช้ node.js
+  
+  ![ui flow](https://www.img.in.th/images/c054517162137af89f0a50ca6ba68ee9.png)
+  ### Delete post API
+  > เป็นapiสำหรับลบโพสที่เคยโพสไปแล้ว
+  * endpoint = /post/delete/:id
+  * id ที่ใช้ส่งไปนั้นคือ idของโพสที่ต้องการจะลบ
+  * request METHOD = DELETE
+  * response ในรูปแบบ JSON
+  ```javascript
+  {
+   'status' : '200 OK',
+   'response': 'DELETE Post Sucess'
+  }
+  ```
+  * พัฒนาโดยใช้ node.js
 
 
 
