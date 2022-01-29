@@ -25,7 +25,7 @@
         ที่ user แต่ละคนโพสไว้และสามารถกดเข้าไปใน post ของแต่ละอันได้เพื่อไปยังหน้า postinformation
    ### Postinformation.js (หน้ารายละเอียดของpost)
        หน้ารายละเอียดของ post แต่ละโพสในส่วนของ body จะมี textfeild ให้เอาไว้ใส่ commend และมี
-       icon button 2 ปุ่มสำหรับกด likepost และ reportpost
+       icon button 2 ปุ่ม สำหรับกด likepost และ reportpost
 
   ### Backend
   ![ui flow](https://www.img.in.th/images/a94fc594633ca9db2f0929a482dd9bfa.png)
