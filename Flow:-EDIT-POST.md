@@ -110,6 +110,20 @@
   ```
   * พัฒนาโดยใช้ node.js
 
+  ![get post by id](https://www.img.in.th/images/a39946103c172e4c3e30760dbaba9381.png)
+  ### Get postByUserId API
+  > เป็นapiสำหรับเรียกดูโพสที่userที่loginมาเป็นคนโพส
+  * endpoint = /post/user/:Id
+  * Id คือ id ของuserแต่ละคน
+  * request METHOD = GET
+  * response ในรูปแบบ JSON
+  ```javascript
+  {
+   'postId': ['61b4ac548c67b0cc88c94701', '61b4ac548c67b0cc88c94705'] 
+  }
+  ```
+  * พัฒนาโดยใช้ node.js
+
   ### DATABASE
   * ใช้ mongoDB ในการเก็บข้อมูล
   * document ที่ใช้ในflowนี้มี 1 document คือ post document
