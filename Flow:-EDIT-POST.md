@@ -12,7 +12,7 @@
    ### Profile Page
    ![ui flow](https://www.img.in.th/images/93402e12326b454f1db72b438dd44366.png)
    ### Edit Post Page
-   ![edit post page](https://www.img.in.th/images/dbba14df253568c78f98b270f7a363e8.png)
+   ![edit post page](https://www.img.in.th/images/885748dbfb62c5d718595d35aad11d95.png)
 
 * ### Acceptance test
    | case no | case name | case description | input : title (0 < length <= 50) | input : description (optional)| input : picture (optional)| expected result |
