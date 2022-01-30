@@ -2,9 +2,6 @@
 ## เทคนิคที่เลือกใช้  : Feature Branch Strategy
      คือ เป็นการให้ developer สร้างกิ่งแยกของแต่ละ feature ออกมาได้
 
-   **เลือกใช้เพราะ**
-- 
-
 
 ![Feature Branch](https://cdn.discordapp.com/attachments/933351742496710728/936985776208642168/155993572204-gitflow.webp)
 
