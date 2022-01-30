@@ -12,7 +12,7 @@
    ### Profile Page
    ![ui flow](https://www.img.in.th/images/93402e12326b454f1db72b438dd44366.png)
    ### Edit Post Page
-   ![ui flow](https://www.img.in.th/images/dbba14df253568c78f98b270f7a363e8.png)
+   ![edit post page](https://www.img.in.th/images/dbba14df253568c78f98b270f7a363e8.png)
 
 * ### Acceptance test
    | case no | case name | case description | input : title (0 < length <= 50) | input : description (optional)| input : picture (optional)| expected result |
@@ -70,6 +70,20 @@
   * endpoint = /post/delete/:id
   * id ที่ใช้ส่งไปนั้นคือ idของโพสที่ต้องการจะลบ
   * request METHOD = DELETE
+  * response ในรูปแบบ JSON
+  ```javascript
+  {
+   'status' : '200 OK',
+   'response': 'DELETE Post Sucess'
+  }
+  ```
+  * พัฒนาโดยใช้ node.js
+  ![get post by id](https://www.img.in.th/images/465a97a210a7de4dc074f71c558495d3.png)
+  ### Get postById API
+  > เป็นapiสำหรับดึงรายละเอียดโพสจากไอดีของโพสนั้นๆ
+  * endpoint = /post/:postId
+  * postid ที่ใช้ส่งไปนั้นคือ idของโพสที่ต้องการดึงข้อมูล
+  * request METHOD = GET
   * response ในรูปแบบ JSON
   ```javascript
   {
