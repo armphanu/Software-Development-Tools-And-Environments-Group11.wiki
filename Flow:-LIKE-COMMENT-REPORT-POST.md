@@ -21,7 +21,7 @@
   ![ui flow](https://www.img.in.th/images/6db0814f52e91a3d1bb8b849d35318e1.png)
 ### พัฒนาโดยใช้ vue
    ### Home.js (หน้า Home)
-        หน้า home ใน flow ของ createpost ส่วนประกอบหลักๆจะมี hearder ที่มี logo ของเว็ป body ที่มีหัวข้อของโพส
+        หน้า home ใน flow ของ like/commend/report ส่วนประกอบหลักๆจะมี hearder ที่มี logo ของเว็ป body ที่มีหัวข้อของโพส
         ที่ user แต่ละคนโพสไว้และสามารถกดเข้าไปใน post ของแต่ละอันได้เพื่อไปยังหน้า postinformation
    ### Postinformation.js (หน้ารายละเอียดของpost)
        หน้ารายละเอียดของ post แต่ละโพสในส่วนของ body จะมี textfield ให้เอาไว้ใส่ commend และมี
