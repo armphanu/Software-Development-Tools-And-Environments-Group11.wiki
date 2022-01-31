@@ -29,7 +29,7 @@
 
 * ### Technical
   ### Frontend
-  ![frontend](https://www.img.in.th/images/c5aba17c6d23bc6e285f92c3ab0a8fa7.png)
+  ![frontend](https://www.img.in.th/images/98959cfe124e07db39c36d84e259dd5f.png)
 ### พัฒนาโดยใช้ vue
    ### Home.js (หน้า Home)
        หน้า home ใน flow ของ editpost ส่วนประกอบหลักๆจะมี hearder ที่มี logo ของเว็ป body ที่มีหัวข้อของโพสที่ user แต่ละคนโพสไว้
