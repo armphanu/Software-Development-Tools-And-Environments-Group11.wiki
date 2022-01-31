@@ -6,3 +6,4 @@
 * [Flow: Like/Comment/Report_Post](https://github.com/armphanu/Software-Development-Tools-And-Environments-Group11/wiki/Flow:-LIKE-COMMENT-REPORT-POST)
 * [Flow: CreateSchedule](https://github.com/armphanu/Software-Development-Tools-And-Environments-Group11/wiki/Flow:-CREATE-SCHEDULE)
 * [Flow: Recommend](https://github.com/armphanu/Software-Development-Tools-And-Environments-Group11/wiki/Flow:-RECOMMEND)
+* [Flow: Matching post or user](https://github.com/armphanu/Software-Development-Tools-And-Environments-Group11/wiki/Flow-:-Matching-post-or-user)
