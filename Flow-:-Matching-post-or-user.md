@@ -18,8 +18,9 @@
    | case no | case name | case description |input : Tag(length <= 20)|expected result |
    |------------- |------------- |------------- |------------- |------------- |
    | 1  |show success|show success|ออกกำลังกายลดต้นขา|หน้า home โชว์ user หรือ post ที่มี tag การออกกำลังกายลดต้นขา|
-   | 2  |edit fail|เพิ่ม tag เกิน20ตัวอักษร|ออกกำลังกายเพื่อลดหน้าท้อง|aleart message: tag เกิน 20 ตัวอักษร|
-   | 3  |edit fail|ใส่ tag เป็น space bar|" "|aleart message: เตือนว่าให้ใส่ tag|
+   | 2  |edit fail|ช่อง input เพิ่ม tag เกิน20ตัวอักษร|ออกกำลังกายเพื่อลดหน้าท้อง|aleart message: tag เกิน 20 ตัวอักษร|
+   | 3  |edit fail|ช่อง input ใส่ tag เป็น space bar|" "|aleart message: ไม่สามารถใส่ tag เป็นช่องว่างได้|
+   | 4  |show success|ไม่มีการเลือก tag หรือใส่ tag ในช่อง input||หน้า home โชว์ user หรือ post ที่มีทั้งในระบบ|
 * ### Technical
   ### Frontend
   ![ui flow1](https://www.img.in.th/images/d0b1cecdf292f803ce6742a591d936e5.png)
