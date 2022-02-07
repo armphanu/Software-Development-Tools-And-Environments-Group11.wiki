@@ -17,7 +17,7 @@
 * ### Acceptance test
    | case no | case name | case description |input : Tag(length <= 20)|expected result |
    |------------- |------------- |------------- |------------- |------------- |
-   | 1  |show success|show success|ออกกำลังกายลดต้นขา|หน้า home โชว์ user หรือ post ที่มีการพูดถึงเกี่ยวกับการออกกำลังกายลดต้นขา|
+   | 1  |show success|show success|ออกกำลังกายลดต้นขา|หน้า home โชว์ user หรือ post ที่มี tag การออกกำลังกายลดต้นขา|
    | 2  |edit fail|เพิ่ม tag เกิน20ตัวอักษร|ออกกำลังกายเพื่อลดหน้าท้อง|aleart message: tag เกิน 20 ตัวอักษร|
    | 3  |edit fail|ใส่ tag เป็น space bar|" "|aleart message: เตือนว่าให้ใส่ tag|
 * ### Technical
