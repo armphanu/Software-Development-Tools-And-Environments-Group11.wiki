@@ -27,9 +27,9 @@
 
   ### พัฒนาโดยใช้ vue
    ### Home.js (หน้า Home)
-       หน้า home ในflowของ Matching post or user ในส่วนหลักๆก็จะมี right-menu ที่มีปุ่มเพื่อกดไปยังหน้า editprofile และ ในส่วนของ
+       หน้า home ในflowของ Matching post or user ในส่วนหลักๆก็จะมี nav-bar ที่มีปุ่มเพื่อกดไปยังหน้า profile และ ในส่วนของ
        body ที่จะโชว์ post หรือ user ที่ matching กับ tag ที่ user ตั้งไว้
    ### Profile.js (หน้าโปรไฟล์)
        หน้า Profile ในส่วนของ body จะมีปุ่ม Edit profile เพื่อไปเพิ่ม tag ในหน้า edit profile 
    ### Edit Profile.js (หน้าแก้ไขโปรไฟล์)
-       หน้า Edit Profile ในส่วนของ body จะมี icon ที่สามารถ เลือก tag ในลักษณะ dropdown ได้ และจะมี text input ที่สามารถเพิ่ม tag เองได้
+       หน้า Edit Profile ในส่วนของ body จะมี icon-dropdown ที่สามารถ เลือก tag ในลักษณะ dropdown ได้ และจะมี text input ที่สามารถเพิ่ม tag เองได้
