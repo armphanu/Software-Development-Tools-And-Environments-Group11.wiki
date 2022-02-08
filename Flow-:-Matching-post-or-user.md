@@ -23,7 +23,7 @@
    | 4  |show success|ไม่มีการเลือก tag หรือใส่ tag ในช่อง input||หน้า home โชว์ user หรือ post ที่มีทั้งในระบบ|
 * ### Technical
   ### Frontend
-  ![ui flow1](https://www.img.in.th/images/d0b1cecdf292f803ce6742a591d936e5.png)
+  ![ui flow1](https://www.img.in.th/images/9298ab92c4092682af7bf9326f5b05d0.png)
 
   ### พัฒนาโดยใช้ vue
    ### Home.js (หน้า Home)
