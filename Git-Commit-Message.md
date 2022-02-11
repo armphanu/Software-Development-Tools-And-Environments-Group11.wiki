@@ -3,7 +3,7 @@
 - [type] : [description]
 
 **ประกอบด้วย**
-- type : ประเภทของการcommit มี add update delete 
+- type : ประเภทของการcommit มี add edit delete 
 - description : คำอธิบายของcommit
 
 ### การเพิ่มข้อมูล
@@ -16,12 +16,12 @@
 
 ### การแก้ไขข้อมูล
 
-- update : [description]
+- edit : [description]
 
 **ตัวอย่าง**
-- update : แก้ไขสีของปุ่ม ตกลง กับ ปุ่ม ยกเลิก ในหน้า create post
-- update : แก้ไขขนาดของ textfield ในหน้า edit post
-- update : แก้ไข icon และ ขนาดของปุ่ม like ในหน้า like/commend/report post
+- edit : แก้ไขสีของปุ่ม ตกลง กับ ปุ่ม ยกเลิก ในหน้า create post
+- edit : แก้ไขขนาดของ textfield ในหน้า edit post
+- edit : แก้ไข icon และ ขนาดของปุ่ม like ในหน้า like/commend/report post
 
 ### ลบข้อมูล
 
