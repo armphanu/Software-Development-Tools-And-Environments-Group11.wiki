@@ -67,3 +67,9 @@
       tag: Array
     }]
     ```
+    ### Database 
+    * ใช้mongodbในการเก็บข้อมูลของpostและuser
+   ### postDB
+   ![matchinguserapi](https://cdn.discordapp.com/attachments/942379736447991810/942429319450493018/postDB.PNG)
+   ### userDB
+   ![matchinguserapi](https://cdn.discordapp.com/attachments/942379736447991810/942429319744090182/userDB.PNG)
