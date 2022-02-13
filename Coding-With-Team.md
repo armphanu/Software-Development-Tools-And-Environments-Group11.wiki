@@ -15,6 +15,8 @@
 
 เนื่องจากทีมของเราได้อิงจาก task ที่กำหนดเอาไว้เป็นหลัก ดังนั้นจึงได้มีการเพิ่ม link ของแต่ละ task เข้าไปในการ commit ด้วย [ตัวอย่างการ commit](https://github.com/armphanu/Software-Development-Tools-And-Environments-Group11/commits/matching_post)
 
-- [Git Commit Message](https://github.com/armphanu/Software-Development-Tools-And-Environments-Group11/wiki/Git-Commit-Message)
+- [Commit Message Format](https://github.com/armphanu/Software-Development-Tools-And-Environments-Group11/wiki/Git-Commit-Message)
 
-- [Branch Strategy](https://github.com/armphanu/Software-Development-Tools-And-Environments-Group11/wiki/Branching-Strategy)
+- [Branch Strategy + Pull Request](https://github.com/armphanu/Software-Development-Tools-And-Environments-Group11/wiki/Branching-Strategy)
+
+- [Other Flow](https://github.com/armphanu/Software-Development-Tools-And-Environments-Group11/wiki/Flow)
