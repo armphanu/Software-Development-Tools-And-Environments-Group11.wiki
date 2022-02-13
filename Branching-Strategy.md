@@ -10,5 +10,9 @@
  - กิ่ง develop คือ กิ่งที่เอาไว้ให้ develop พัฒนาโปรแกรม เพื่อทดสอบ โปรแกรม ก่อนที่จะเอาไปรวมกับกิ่ง master
  - กิ่ง feature คือ กิ่งที่เอาไว้ให้ สำหรับพัฒนา feature ต่างๆ เช่น create post, edit post, commend/like/report ก็จะมี กิ่ง feature 3 กิ่งแยกกัน และเมื่อพัฒนา feature ไหนทำเสร็จแล้วก็จะ merge รวมกับกิ่ง develop โดยการยิง pull request และเมื่อทำการ merge เสร็จแล้วก็ต้องทำการลบกิ่ง featrue นั้น
 
+###การ pullrequest
+ - เมื่อfeatureเสร็จให้ทำการpullrequest เข้าไปรวมที่กิ่ง develop
+ - เมื่อต้องการให้เพื่อนช่วย review code หรือcomment code สามารถทำได้โดยการเพิ่ม branch มาและทำการ pullrequest รวมกลับไปเมื่อทำการ mergeรวมกันแล้วให้ทำการลบกิ่งนั้นทิ้งทันที
+ - การpullrequest คนเปิด pr ต้องทำการเพิ่มคนcomment อย่างน้อย1คน
 
 
