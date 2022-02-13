@@ -11,6 +11,6 @@
 | 12-02-2022 | 13.00-16.00 | เก็บงาน/แก้บัค |
 | 13-02-2022 | 13.00-14.00 | deploy |
 
-โดยที่จะทำตามรายละเอียดของ task ที่ได้กำหนดเอาไว้ใน [trello](https://trello.com/b/9xn1xGbO/sw-dev-tool-11) รวมทั้งยังกำหนดวันที่ควรเสร็จไว้ เพื่องานจะได้เป็นไปตามแผนที่วาง
+โดยที่จะทำตามรายละเอียดของ task ที่ได้กำหนดเอาไว้ใน [trello](https://trello.com/b/9xn1xGbO/sw-dev-tool-11) รวมทั้งยังกำหนดวันที่ควรจะเสร็จไว้ เพื่องานจะได้เป็นไปตามแผนที่วาง
 
-เนื่องจากทีมของเราได้อิงจาก task ที่กำหนดเอาไว้เป็นหลัก ดังนั้นจึงได้เพิ่ม link ของแต่ละ task เข้าไปในการ commit ด้วย [ตัวอย่างการ commit](https://github.com/armphanu/Software-Development-Tools-And-Environments-Group11/commits/matching_post)
+เนื่องจากทีมของเราได้อิงจาก task ที่กำหนดเอาไว้เป็นหลัก ดังนั้นจึงได้มีการเพิ่ม link ของแต่ละ task เข้าไปในการ commit ด้วย [ตัวอย่างการ commit](https://github.com/armphanu/Software-Development-Tools-And-Environments-Group11/commits/matching_post)
