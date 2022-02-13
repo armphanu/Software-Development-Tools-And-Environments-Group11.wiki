@@ -33,3 +33,37 @@
        หน้า Profile ในส่วนของ body จะมีปุ่ม Edit profile เพื่อไปเพิ่ม tag ในหน้า edit profile 
    ### Edit Profile.js (หน้าแก้ไขโปรไฟล์)
        หน้า Edit Profile ในส่วนของ body จะมี icon-dropdown ที่สามารถ เลือก tag ในลักษณะ dropdown ได้ และจะมี text input ที่สามารถเพิ่ม tag เองได้
+
+  ### Backend
+   ![matchingapi](https://www.img.in.th/images/a01865b7b072f356dc8944c0d0160b02.png)
+    ### Matching post API
+    > เป็นapiสำหรับแมชโพสตามtagของโพสกับtagที่userสนใจ
+    * endpoint = /post/:id
+    > :id = userId
+    * request METHOD = GET 
+    * request body ในรูปแบบ JSON 
+    ```javascript
+    [{
+      'title': 'วิธีลดน้ำหนักแบบรวดเร็ว',
+      'description': 'การลดน้ำหนักแบบรวดเร็ว.....',
+      'tag': ['ลดน้ำหนัก'],
+    }]
+    ```
+    ![matchinguserapi](https://www.img.in.th/images/cb1893cf2aa8ebbabf7c9a5dd90d7c93.png)
+    ### Matching user API
+    > เป็นapiสำหรับแมชuserตามtagของuserคนอื่นกับtagที่userสนใจ
+    * endpoint = /user/:id
+    > :id = userId
+    * request METHOD = GET 
+    * request body ในรูปแบบ JSON 
+    ```javascript
+    [{
+      user_name: String,
+      password: String,
+      phone_number: String,
+      email: String,
+      first_name: String,
+      last_name: String,
+      tag: Array
+    }]
+    ```
