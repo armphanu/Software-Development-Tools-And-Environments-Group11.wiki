@@ -1,9 +1,6 @@
 ### killer feature
 [Matching post or user](https://github.com/armphanu/Software-Development-Tools-And-Environments-Group11/wiki/Flow-:-Matching-post-or-user)
-### แก้ไข Git Commit Message
-[Git Commit Message](https://github.com/armphanu/Software-Development-Tools-And-Environments-Group11/wiki/Git-Commit-Message)
-### แก้ไข/เพิ่มเติม branch strategy
-[branch strategy](https://github.com/armphanu/Software-Development-Tools-And-Environments-Group11/wiki/Branching-Strategy)
+### [List of Task](https://trello.com/b/9xn1xGbO/sw-dev-tool-11)
 ### [Coding With Team](https://github.com/armphanu/Software-Development-Tools-And-Environments-Group11/wiki/Coding-With-Team)
 ### [Deployment on target server](https://github.com/armphanu/Software-Development-Tools-And-Environments-Group11/wiki/Deployment-on-target-server)
 
