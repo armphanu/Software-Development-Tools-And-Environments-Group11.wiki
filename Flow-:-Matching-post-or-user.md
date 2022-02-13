@@ -7,12 +7,12 @@
    > * เมื่อเพิ่ม tag ที่สนใจเสร็จสิ้นผู้ใช้ทำการกดปุ่มยืนยันและกลับมาที่หน้าโปรไฟล์พร้อมกับ tag ที่ user สนใจมาโชว์ยังหน้า profile
    > * ผู้ใช้กดกลับไปยังหน้า Home เพื่อดู post หรือ user ที่ matching กับ tag ที่ user ใส่ลงไป
 * ### UI flow
-    ### Home Page
-   ![ui flow](https://www.img.in.th/images/fbdc8860b6fc58a37befa97de1765c64.png)
+   ### Home Page
+   ![ui flow](https://cdn.discordapp.com/attachments/942379736447991810/942380046260264990/fbdc8860b6fc58a37befa97de1765c64.png)
    ### Profile Page
-   ![ui flow](https://www.img.in.th/images/93402e12326b454f1db72b438dd44366.png)
+   ![ui flow](https://cdn.discordapp.com/attachments/942379736447991810/942380163952439336/93402e12326b454f1db72b438dd44366.png)
    ### Edit Profile Page
-   ![Edit](https://www.img.in.th/images/55566e88a3e05c34eea98991d8f7818a.png)
+   ![Edit](https://cdn.discordapp.com/attachments/942379736447991810/942380272991748166/55566e88a3e05c34eea98991d8f7818a.png)
 
 * ### Acceptance test
    | case no | case name | case description |input : Tag(length <= 20)|expected result |
@@ -23,7 +23,7 @@
    | 4  |show success|ไม่มีการเลือก tag หรือใส่ tag ในช่อง input||หน้า home โชว์ user หรือ post ที่มีทั้งในระบบ|
 * ### Technical
   ### Frontend
-  ![ui flow1](https://www.img.in.th/images/c21d051be36fcc8f5c7cc1b5e6aebbf2.png)
+  ![ui flow1](https://cdn.discordapp.com/attachments/942379736447991810/942380360757563452/c21d051be36fcc8f5c7cc1b5e6aebbf2.png)
 
   ### พัฒนาโดยใช้ vue
    ### Home.js (หน้า Home)
@@ -35,7 +35,7 @@
        หน้า Edit Profile ในส่วนของ body จะมี icon-dropdown ที่สามารถ เลือก tag ในลักษณะ dropdown ได้ และจะมี text input ที่สามารถเพิ่ม tag เองได้
 
   ### Backend
-   ![matchingapi](https://www.img.in.th/images/a01865b7b072f356dc8944c0d0160b02.png)
+   ![matchingapi](https://cdn.discordapp.com/attachments/942379736447991810/942380399181561896/MP.PNG)
     ### Matching post API
     > เป็นapiสำหรับแมชโพสตามtagของโพสกับtagที่userสนใจ
     * endpoint = /post/:id
@@ -49,7 +49,7 @@
       'tag': ['ลดน้ำหนัก'],
     }]
     ```
-    ![matchinguserapi](https://www.img.in.th/images/cb1893cf2aa8ebbabf7c9a5dd90d7c93.png)
+    ![matchinguserapi](https://cdn.discordapp.com/attachments/942379736447991810/942380399395495936/Mu.PNG)
     ### Matching user API
     > เป็นapiสำหรับแมชuserตามtagของuserคนอื่นกับtagที่userสนใจ
     * endpoint = /user/:id
