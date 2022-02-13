@@ -14,3 +14,7 @@
 โดยที่จะทำตามรายละเอียดของ task ที่ได้กำหนดเอาไว้ใน [trello](https://trello.com/b/9xn1xGbO/sw-dev-tool-11) รวมทั้งยังกำหนดวันที่ควรจะเสร็จไว้ เพื่องานจะได้เป็นไปตามแผนที่วาง
 
 เนื่องจากทีมของเราได้อิงจาก task ที่กำหนดเอาไว้เป็นหลัก ดังนั้นจึงได้มีการเพิ่ม link ของแต่ละ task เข้าไปในการ commit ด้วย [ตัวอย่างการ commit](https://github.com/armphanu/Software-Development-Tools-And-Environments-Group11/commits/matching_post)
+
+- [Git Commit Message](https://github.com/armphanu/Software-Development-Tools-And-Environments-Group11/wiki/Git-Commit-Message)
+
+- [Branch Strategy](https://github.com/armphanu/Software-Development-Tools-And-Environments-Group11/wiki/Branching-Strategy)
