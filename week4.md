@@ -8,4 +8,6 @@
 - ผู้ใช้เข้ามาหน้า home ต้องกดปุ่ม account ที่ navbar และ register กับ login ก่อนใช้งานระบบ
 
   [demo web app](https://exercise-commu-app123.herokuapp.com)
-### Demo and Review :: First flow + Acceptance tests
+
+### [Demo and Review :: First flow + Acceptance tests](https://github.com/armphanu/Software-Development-Tools-And-Environments-Group11/wiki/Demo-and-Review-::-First-flow---Acceptance-tests)
+
