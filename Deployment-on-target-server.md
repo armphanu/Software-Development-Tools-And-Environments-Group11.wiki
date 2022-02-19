@@ -11,3 +11,18 @@
     2. เริ่มต้นได้ทันทีไม่ต้องปรับแต่งมาก
     
     3. รองรับได้หลายภาษา
+### ขั้นตอนการ deploy
+  1. login เว็ป heroku.com
+  2. ทำการสร้าง app ใหม่ขึ้นมา
+  3. deploy โดยใช้ Heroku CLI 
+  > 
+     
+     3.1 $ heroku login
+     Clone the repository
+     3.2 $ heroku git:clone -a <project-name>
+         $ cd <project-name>
+     Deploy your changes
+     3.3 $ git add .
+         $ git commit -am "make it better"
+         $ git push heroku master
+  4. รอจนกว่าระบบจะ build เสร็จการdeployก็จะเสร็จสิ้น
