@@ -13,7 +13,7 @@
 
 โดยที่จะทำตามรายละเอียดของ task ที่ได้กำหนดเอาไว้ใน [trello](https://trello.com/b/9xn1xGbO/sw-dev-tool-11) รวมทั้งยังกำหนดวันที่ควรจะเสร็จไว้ เพื่องานจะได้เป็นไปตามแผนที่วาง
 
-![task](https://www.img.in.th/images/e214dd9eb013489b2ce50453b15cf35a.jpg)
+![task](https://imgz.io/images/2022/02/19/e214dd9eb013489b2ce50453b15cf35a.jpg)
 > รายละเอียดของ task
 
 
