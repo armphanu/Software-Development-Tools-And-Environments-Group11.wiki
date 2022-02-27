@@ -7,7 +7,7 @@
    - open new console
    - npm run all_test
 
-   หรือถ้าต้องการเปิดconsoleของcypress ทำได้โดย
+   หรือถ้าต้องจะรันทีละ test ทำการเปิดconsoleของcypress ทำได้โดย
    - cd front-end
    - npm run serve
    - npm run cypress:open
