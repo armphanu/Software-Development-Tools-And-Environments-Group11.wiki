@@ -1,4 +1,4 @@
-## Frontend
+# Frontend
 ![Frontend](https://cdn.discordapp.com/attachments/919938576190431314/947081275527823401/Screenshot_290.png)
 ### HTML
 - เป็นส่วนที่ Vue นั้น Render ออกมาเป็น UI ที่เอาไว้ติดต่อกับ user
@@ -30,15 +30,16 @@
 ### TextInputCustomTag
 - เป็นส่วนที่เอาไว้สร้าง tag ใหม่เองที่นอกเหนือไปจาก default tag ที่มีในระบบ
 ### ButtonChange
-- เป็นปุ่มที่จะทำการ update ข้อมูลที่ทำการแก้ไขไปไม่ว่าจะเป็นในส่วนของรายละเอียด user หริอ tag
+- เป็นปุ่มที่จะทำการ update ข้อมูลที่ทำการแก้ไขไปไม่ว่าจะเป็นในส่วนของรายละเอียด user หรือ tag
 
 
-## Backend
+***
+
+# Backend
 ![Backend](https://media.discordapp.net/attachments/919938576190431314/947081242061471764/Screenshot_291.png?width=1058&height=595)
 ### API Get Post By UserId
 - Controller Layer
-   > เป็น api เอาของหน้า HomePage ที่เอาไว้สำหรับ matching post กับ user โดยมีการรับข้อมูลและส่งข้อมูลให้กับฝั่งของ user โดยข้อมูลที่่จะทำการรับก็คือ Id ของ User
-และส่ง post ที่มี tag ตรงกับ user ไปยัง frontend
+   > เป็น api เอาของหน้า HomePage ที่เอาไว้สำหรับ matching post กับ user โดยมีการรับข้อมูลและส่งข้อมูลให้กับฝั่งของ user โดยข้อมูลที่จะทำการรับก็คือ Id ของ User และส่ง post ที่มี tag ตรงกับ user ไปยัง frontend
 
 - Service Layer
    > เป็น api ของหน้า home.vue โดยจะรับ Id ของ User และนำไปหาใน database ว่า user นั้นมี tag อะไรบ้างและนำ tag ที่ได้ไปค้นหาใน database 
