@@ -12,6 +12,9 @@
     
     3. รองรับได้หลายภาษา
 ### ขั้นตอนการ deploy
+     ก่อน deploy ให้
+     - npm install 
+     - npm run build
   1. login เว็ป heroku.com
   2. ทำการสร้าง app ใหม่ขึ้นมา
   3. deploy โดยใช้ Heroku CLI 
