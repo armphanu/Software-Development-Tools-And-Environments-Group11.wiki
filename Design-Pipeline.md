@@ -72,7 +72,7 @@ Stage6 :  ทดสอบในรูปแบบของ e2e test
             }
         }
 
-Stage7 : ทำการ deploy 
+Stage7 : ทำการ deploy โดยใช้ heroku
 ### Notification
        stage('Notification') {
             steps {
