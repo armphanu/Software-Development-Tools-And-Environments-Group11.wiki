@@ -1,6 +1,6 @@
 # Frontend
 
-![front](https://www.img.in.th/images/bd5a352555fdb41d1f283b8fb9a7dfb5.jpg)
+![front](https://www.img.in.th/images/fbb2bb05d5c92e4db1ba2d9458d92873.png)
 ### Pull Code
 
 
@@ -64,6 +64,15 @@ Stage5 : ทดสอบในรูปแบบของ Component test
         }
 
 Stage6 :  ทดสอบในรูปแบบของ e2e test
+### Build
+        stage('Build') {
+            steps {
+                    sh '''cd front-end
+                    npm run build'''
+            }
+        }
+
+Stage7 : ทำการ Build project
 
 ### Deploy
         stage('Deploy') {
@@ -72,7 +81,7 @@ Stage6 :  ทดสอบในรูปแบบของ e2e test
             }
         }
 
-Stage7 : ทำการ deploy โดยใช้ heroku
+Stage8 : ทำการ deploy โดยใช้ heroku
 ### Notification
        stage('Notification') {
             steps {
@@ -80,4 +89,4 @@ Stage7 : ทำการ deploy โดยใช้ heroku
             }
         }
     }
-Stage8 : แจ้งเตือนว่า การทำงานทั้งหมดผ่านทุก state ผ่านทาง email
+Stage9 : แจ้งเตือนว่า การทำงานทั้งหมดผ่านทุก state ผ่านทาง email
