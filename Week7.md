@@ -1,3 +1,13 @@
 # Update Pipeline
 - [Design Pipeline Front-End](https://github.com/armphanu/Software-Development-Tools-And-Environments-Group11/wiki/Design-Pipeline)
 - [Design Pipeline Back-End](https://github.com/armphanu/Software-Development-Tools-And-Environments-Group11/wiki/Design-Pipeline-Back-End)
+
+**Update pipeline in**
+
+front-end
+
+* [http://128.199.188.21:8080/job/team-11-frontend/](http://128.199.188.21:8080/job/team-11-frontend/)
+
+back-end
+
+* [http://128.199.188.21:8080/job/team-11-backend/](http://128.199.188.21:8080/job/team-11-backend/)
