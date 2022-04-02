@@ -1,47 +1,45 @@
 # Backend
 
-![front](https://sv1.picz.in.th/images/2022/03/20/rFOG5P.jpg)
+![back](https://www.img.in.th/images/a4f5a25cc4abf6824fbecdeea9a3c6a4.jpg)
 ### Pull Code
 
     stages {
         stage('Pull Code') {
             steps {
-                git branch: 'main', url: 'https://github.com/armphanu/Software-Development-Tools-And-Environments-Group11.git'
+                checkout scm
             }
         }
 
-Stage1 : ทำการ pull code มาจาก branch main ของ project
+ทำการ pull code มาจาก branch main ของ project เมื่อมีการ commit เพิ่ม
 
 ### Download dependency
         stage('Download dependency') {
             steps {
-                sh '''cd back-end
-                npm install'''
+                sh '''npm install'''
             }
         }
 
-Stage2 : ทำการติดตั้ง dependencies ต่างๆของ project
+ทำการติดตั้ง dependencies ต่างๆของ project
 
 
 ### Unit Test 
         stage('Run unit test and code coverage') {
             steps {
-                   echo 'npm run test:unit'
+                   sh '''npm test -- unit.test.js'''
             }
  
         }
 
-Stage3 : ทดสอบในรูปแบบของ Unit Test
+ทดสอบในรูปแบบของ Unit Test
 
 ### Component Test
         stage('Run component test') {
             steps {
-                    sh '''cd back-end
-                    npm run test'''
+                    sh '''npm test -- handler.test.js'''
             }
         }
 
-Stage4 : ทดสอบในรูปแบบของ Component test
+ทดสอบในรูปแบบของ Component test
 
 
 ### Deploy
@@ -51,7 +49,7 @@ Stage4 : ทดสอบในรูปแบบของ Component test
             }
         }
 
-Stage5 : ทำการ deploy โดยใช้ heroku
+ทำการ deploy โดยใช้ heroku
 ### Notification
        stage('Notification') {
             steps {
@@ -59,4 +57,55 @@ Stage5 : ทำการ deploy โดยใช้ heroku
             }
         }
     }
-Stage6 : แจ้งเตือนว่า การทำงานทั้งหมดผ่านทุก state ผ่านทาง email
+แจ้งเตือนว่า การทำงานทั้งหมดผ่านทุก state ผ่านทาง email
+
+# Generate test report and code coverage
+![back-1](https://www.img.in.th/images/8253cccf5a41837efad2e75f2edf5cb6.jpg)      
+
+
+### Create code coverage unit test
+       stage('Create code coverage unit test') {
+            steps {
+                publishHTML([allowMissing: false, alwaysLinkToLastBuild: false, keepAll: true, reportDir: 'back-end/coverage_unit/lcov-report', reportFiles: 'index.html', reportName: 'unit code coverage Report', reportTitles: 'unit code coverage Report'])
+            }
+        }
+    }
+
+ทำการ generate code coverage ที่เป็น HTML ของ unit test
+
+### Create test report unit test
+       stage('Create test report unit test') {
+            steps {
+                 publishHTML([allowMissing: false, alwaysLinkToLastBuild: false, keepAll: true, reportDir: 'back-end', reportFiles: 'test-report_unit.html', reportName: 'unit Test Report', reportTitles: 'unit Test Report'])
+            }
+        }
+    }
+ทำการ generate test report ที่เป็น HTML ของ unit test
+
+
+### Create code coverage component test
+       stage('Create code coverage component test') {
+            steps {
+               clover(cloverReportDir: 'back-end/coverage', cloverReportFileName: 'clover.xml',
+                    healthyTarget: [methodCoverage: 70, conditionalCoverage: 80, statementCoverage: 80],
+                    unhealthyTarget: [methodCoverage: 0, conditionalCoverage: 0, statementCoverage: 0],
+                    failingTarget: [methodCoverage: 0, conditionalCoverage: 0, statementCoverage: 0]
+                )
+                publishHTML([allowMissing: false, alwaysLinkToLastBuild: false, keepAll: true, reportDir: 'back-end/coverage/lcov-report', reportFiles: 'index.html', reportName: 'component code coverage Report', reportTitles: 'component code coverage Report'])
+            }
+        }
+    }
+![back-2](https://www.img.in.th/images/e5bb100cb417e0112ad7e6bac97ac7b2.jpg)  
+
+ทำการ generate code coverage ทั้งกราฟและ HTML ของ component test
+
+
+### Create test report component test
+       stage('Create test report component test') {
+            steps {
+                  publishHTML([allowMissing: false, alwaysLinkToLastBuild: false, keepAll: true, reportDir: 'back-end', reportFiles: 'test-report.html', reportName: 'component Test Report', reportTitles: 'component Test Report'])
+            }
+        }
+    }
+ทำการ generate test report ที่เป็น HTML ของ component test
+
