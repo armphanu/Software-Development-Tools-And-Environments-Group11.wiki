@@ -1,17 +1,16 @@
 # Frontend
 
-![front](https://www.img.in.th/images/fbb2bb05d5c92e4db1ba2d9458d92873.png)
+![front](https://www.img.in.th/images/945c0a27432aec61c0411978c57fd8c0.png)
 ### Pull Code
-
 
     stages {
         stage('Pull Code') {
             steps {
-                git branch: 'main', url: 'https://github.com/armphanu/Software-Development-Tools-And-Environments-Group11.git'
+                checkout scm
             }
         }
 
-Stage1 : ทำการ pull code มาจาก branch main ของ project
+ทำการ pull code มาจาก branch main ของ project เมื่อมีการ commit เพิ่ม
 
 ### Download dependency
         stage('Download dependency') {
@@ -21,7 +20,7 @@ Stage1 : ทำการ pull code มาจาก branch main ของ project
             }
         }
 
-Stage2 : ทำการติดตั้ง dependencies ต่างๆของ project
+ทำการติดตั้ง dependencies ต่างๆของ project
 
 ### Scan code with Lint
         stage('Scan code with Lint') {
@@ -31,9 +30,9 @@ Stage2 : ทำการติดตั้ง dependencies ต่างๆขอ
             }
         }
 
-Stage3 : ทำการเช็ค error ของไฟล์ code โดยใช้ lint
+ทำการเช็ค error ของไฟล์ code โดยใช้ lint
 
-### Unit Test and Code Coverage
+### Run Unit Test
         stage('Run unit test and code coverage') {
             steps {
                 sh '''cd front-end
@@ -42,7 +41,7 @@ Stage3 : ทำการเช็ค error ของไฟล์ code โดย�
  
         }
 
-Stage4 : ทำ unit test กับแสดง code coverage
+ทดสอบในรูปแบบของ unit test 
 
 ### Component Test
         stage('Run component test') {
@@ -52,18 +51,9 @@ Stage4 : ทำ unit test กับแสดง code coverage
             }
         }
 
-Stage5 : ทดสอบในรูปแบบของ Component test
+ทดสอบในรูปแบบของ Component test
 
-### E2E test
-        stage('Run E2E test') {
-            steps {
-                    sh '''cd front-end
-                    npx browserslist@latest --update-db
-                    npm run e2e_test'''
-            }
-        }
 
-Stage6 :  ทดสอบในรูปแบบของ e2e test
 ### Build
         stage('Build') {
             steps {
@@ -72,7 +62,7 @@ Stage6 :  ทดสอบในรูปแบบของ e2e test
             }
         }
 
-Stage7 : ทำการ Build project
+ทำการ Build project
 
 ### Deploy
         stage('Deploy') {
@@ -81,7 +71,7 @@ Stage7 : ทำการ Build project
             }
         }
 
-Stage8 : ทำการ deploy โดยใช้ heroku
+ทำการ deploy โดยใช้ heroku
 ### Notification
        stage('Notification') {
             steps {
@@ -89,4 +79,42 @@ Stage8 : ทำการ deploy โดยใช้ heroku
             }
         }
     }
-Stage9 : แจ้งเตือนว่า การทำงานทั้งหมดผ่านทุก state ผ่านทาง email
+แจ้งเตือนว่า การทำงานทั้งหมดผ่านทุก state ผ่านทาง email
+
+# Generate test report and code coverage
+![front-1](https://www.img.in.th/images/de42d84635cc4b363fec719854ad1b0b.jpg)      
+
+
+### Create code coverage unit test
+       stage('Create code coverage unit test') {
+            steps {
+                clover(cloverReportDir: 'front-end/coverage', cloverReportFileName: 'clover.xml',
+                    healthyTarget: [methodCoverage: 70, conditionalCoverage: 80, statementCoverage: 80],
+                    unhealthyTarget: [methodCoverage: 0, conditionalCoverage: 0, statementCoverage: 0],
+                    failingTarget: [methodCoverage: 0, conditionalCoverage: 0, statementCoverage: 0]
+                )
+                publishHTML([allowMissing: false, alwaysLinkToLastBuild: false, keepAll: true, reportDir: 'front-end/coverage/lcov-report', reportFiles: 'index.html', reportName: 'Unit code coverage Report', reportTitles: 'Unit code coverage Report'])
+            }
+        }
+    }
+![front-2](https://www.img.in.th/images/45d0f92be429d60a8fd30e86b3fd6cf8.jpg)
+
+ทำการ generate code coverage ทั้งกราฟและ HTML ของ unit test
+
+### Create test report unit test
+       stage('Create test report unit test') {
+            steps {
+                 publishHTML([allowMissing: false, alwaysLinkToLastBuild: false, keepAll: true, reportDir: 'front-end', reportFiles: 'test-report.html', reportName: 'Unit Test Report', reportTitles: 'Unit Test Report'])
+            }
+        }
+    }
+ทำการ generate test report ที่เป็น HTML ของ unit test
+
+### Create test report component test
+       stage('Create test report component test') {
+            steps {
+                  publishHTML([allowMissing: false, alwaysLinkToLastBuild: false, keepAll: true, reportDir: 'front-end/cypress/reports', reportFiles: 'index.html', reportName: 'component Test Report', reportTitles: 'component Test Report'])
+            }
+        }
+    }
+ทำการ generate test report ที่เป็น HTML ของ component test
