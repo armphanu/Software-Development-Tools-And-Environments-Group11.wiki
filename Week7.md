@@ -35,3 +35,23 @@ back-end
 
 ## สรุปเอกสารเรื่อง best-pratices
 - [best-practice](https://github.com/armphanu/Software-Development-Tools-And-Environments-Group11/wiki/สรุปเอกสารเรื่อง-best-pratices)
+* สรุป Line change และ จำนวน commit ของ Wiki 
+
+   | No. | Name | Line Change (%) | No. of Commit (%) |
+   | --- | --- | --- | ---|
+   | 1  | Thanawat080  |       lines changed: 528    (23%) |  commits:       93     (28%) |
+   | 2  | manussavee |   lines changed: 469    (20%) |    commits:       110    (33%) |
+   | 3  | Pommy |   lines changed: 424    (18%) | commits:       22     (7%)|
+   | 4  | armphanu |   lines changed: 458    (20%) |  commits:       68     (20%)|
+   | 5  | BaySP |   lines changed: 438    (19%) |    commits:       45     (13%) |
+
+
+* สรุป Line change และ จำนวน commit ของ Code
+
+   | No. | Name | Line Change (%) | No. of Commit (%) |
+   | --- | --- | --- | ---|
+   | 1  | Thanawat080  |  lines changed: 68397  (20%) |commits:       16     (31%)|
+   | 2  | manussavee | lines changed: 67952  (20%) |  commits:       9      (18%) |
+   | 3  | Pommy |lines changed: 67911  (20%) |commits:       5      (10%) |
+   | 4  | armphanu |lines changed: 69744  (20%) |commits:       12     (24%) |
+   | 5  | BaySP |  lines changed: 67793  (20%) |  commits:       5      (10%) |
