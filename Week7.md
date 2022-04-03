@@ -42,11 +42,11 @@ back-end
 
    | No. | Name | Line Change (%) | No. of Commit (%) |
    | --- | --- | --- | ---|
-   | 1  | Thanawat080  |       lines changed: 528    (23%) |  commits:       93     (28%) |
-   | 2  | manussavee |   lines changed: 469    (20%) |    commits:       110    (33%) |
-   | 3  | Pommy |   lines changed: 424    (18%) | commits:       22     (7%)|
-   | 4  | armphanu |   lines changed: 458    (20%) |  commits:       68     (20%)|
-   | 5  | BaySP |   lines changed: 438    (19%) |    commits:       45     (13%) |
+   | 1  | Thanawat080  |       lines changed: 528    (22%) |  commits:       93     (27%) |
+   | 2  | manussavee |   lines changed: 469    (19%) |    commits:       110    (32%) |
+   | 3  | Pommy |   lines changed: 424    (21%) | commits:       22     (8%)|
+   | 4  | armphanu |   lines changed: 458    (19%) |  commits:       68     (20%)|
+   | 5  | BaySP |   lines changed: 438    (18%) |    commits:       45     (13%) |
 
 
 * สรุป Line change และ จำนวน commit ของ Code
