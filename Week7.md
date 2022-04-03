@@ -21,3 +21,6 @@ front-end
 back-end
 
 * [https://hub.docker.com/r/armphanu/team-11-backend](https://hub.docker.com/r/armphanu/team-11-backend)
+
+## นำbest-practices มาใช้กับ Dockerfile
+- [Design Pipeline Front-End](https://github.com/armphanu/Software-Development-Tools-And-Environments-Group11/wiki/Design-Pipeline)
