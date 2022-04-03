@@ -32,7 +32,7 @@ back-end
 
 ## นำbest-practices มาใช้กับ Dockerfile
 
-- [สรุปการสร้าง Dockerfile]()
+- [สรุปการสร้าง Dockerfile](https://github.com/armphanu/Software-Development-Tools-And-Environments-Group11/wiki/%E0%B8%AA%E0%B8%A3%E0%B8%B8%E0%B8%9B%E0%B8%81%E0%B8%B2%E0%B8%A3%E0%B8%AA%E0%B8%A3%E0%B9%89%E0%B8%B2%E0%B8%87-Dockerfile)
 
 - [best-practices Dockerfile](https://github.com/armphanu/Software-Development-Tools-And-Environments-Group11/wiki/Best-practices-%E0%B8%81%E0%B8%B1%E0%B8%9A-Dockerfile)
 
