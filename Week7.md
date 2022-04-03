@@ -11,3 +11,13 @@ front-end
 back-end
 
 * [http://128.199.188.21:8080/job/team-11-backend/](http://128.199.188.21:8080/job/team-11-backend/)
+
+Docker image
+
+front-end
+
+* [https://hub.docker.com/r/armphanu/team-11-frontend](https://hub.docker.com/r/armphanu/team-11-frontend)
+
+back-end
+
+* [https://hub.docker.com/r/armphanu/team-11-backend](https://hub.docker.com/r/armphanu/team-11-backend)
