@@ -32,3 +32,6 @@ back-end
 
 ## นำbest-practices มาใช้กับ Dockerfile
 - [best-practices Dockerfile](https://github.com/armphanu/Software-Development-Tools-And-Environments-Group11/wiki/Best-practices-%E0%B8%81%E0%B8%B1%E0%B8%9A-Dockerfile)
+
+## สรุปเอกสารเรื่อง best-pratices
+- [best-practice](https://github.com/armphanu/Software-Development-Tools-And-Environments-Group11/wiki/สรุปเอกสารเรื่อง-best-pratices)
