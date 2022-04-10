@@ -17,11 +17,11 @@
 
    | No. | Name | Line Change (%) | No. of Commit (%) |
    | --- | --- | --- | ---|
-   | 1  | Thanawat080  |       lines changed: 528    (22%) |  commits:       93     (27%) |
-   | 2  | manussavee |   lines changed: 469    (19%) |    commits:       110    (32%) |
-   | 3  | Pommy |   lines changed: 424    (21%) | commits:       22     (8%)|
-   | 4  | armphanu |   lines changed: 458    (19%) |  commits:       68     (20%)|
-   | 5  | BaySP |   lines changed: 438    (18%) |    commits:       45     (13%) |
+   | 1  | Thanawat080  |       lines changed: 657    (26%) |  commits:       104     (29%) |
+   | 2  | manussavee |   lines changed: 509    (20%) |    commits:       117    (32%) |
+   | 3  | Pommy |   lines changed: 518    (20%) | commits:       22     (7%)|
+   | 4  | armphanu |   lines changed: 458    (19%) |  commits:       68     (18%)|
+   | 5  | BaySP |   lines changed: 438    (17%) |    commits:       45     (12%) |
 
 
 ### สรุป Line change และ จำนวน commit ของ Code
