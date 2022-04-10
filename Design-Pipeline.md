@@ -1,6 +1,6 @@
 # Frontend
 
-![front](https://www.img.in.th/images/945c0a27432aec61c0411978c57fd8c0.png)
+![front](https://www.img.in.th/images/83d8ce556e2f0ef7319e23f1d393221f.png)
 ### Pull Code
 
     stages {
@@ -54,24 +54,47 @@
 ทดสอบในรูปแบบของ Component test
 
 
-### Build
-        stage('Build') {
+### Tagging github
+        stage('tagging github') {
             steps {
-                    sh '''cd front-end
-                    npm run build'''
+                   withCredentials([gitUsernamePassword(credentialsId: '7882d410-36db-40f1-9bd4-80675b0f5556', gitToolName: 'git-tool')]) {
+                    sh 'git tag ' + '1.0.'+ BUILD_NUMBER
+                    sh 'git tag'
+                    sh 'git push origin ' + '1.0.' + BUILD_NUMBER
+                }
             }
         }
 
-ทำการ Build project
+ทำการ ติด tag ให้ สำหรับการ build แต่ละครั้ง ในjenkins
 
 ### Deploy
         stage('Deploy') {
-            steps {
-                echo 'Deploy'
+             steps {
+                script{
+                    def remote = [:]
+                    remote.name = "root"
+                    remote.host = '159.65.12.177'
+                    remote.user = 'root'
+                    remote.password = 'xitgmLwmp12q'
+                    remote.allowAnyHosts = true
+                    sshCommand remote: remote, command: "git clone -b matching_post https://github.com/armphanu/Software-Development-Tools-And-Environments-Group11.git"
+                    sshCommand remote: remote, command: "docker-compose -f Software-Development-Tools-And-Environments-Group11/docker-compose-build.yml build frontend"
+                    sshCommand remote: remote, command: "docker-compose -f Software-Development-Tools-And-Environments-Group11/docker-compose-deploy.yml up -d frontend"
+                    sshCommand remote: remote, command: "rm -r Software-Development-Tools-And-Environments-Group11"
+
+                }
+            }
+            post{
+                failure{
+                    withCredentials([gitUsernamePassword(credentialsId: '7882d410-36db-40f1-9bd4-80675b0f5556', gitToolName: 'git-tool')]) {
+                    sh 'git tag -d ' + '1.0.'+ BUILD_NUMBER
+                    }
+                        
+                }
             }
         }
 
-ทำการ deploy โดยใช้ heroku
+ทำการ deploy โดยใช้ docker โดยถ้า deploy ไม่สำเร็จ จะทำการลบ tag
 ### Notification
        stage('Notification') {
             steps {
