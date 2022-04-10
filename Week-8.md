@@ -13,7 +13,7 @@
 | 2022/04/09| 29|10 | 19|
 |2022/04/10 | 21 |11 | 10|
 
-* สรุป Line change และ จำนวน commit ของ Wiki 
+### สรุป Line change และ จำนวน commit ของ Wiki 
 
    | No. | Name | Line Change (%) | No. of Commit (%) |
    | --- | --- | --- | ---|
@@ -24,12 +24,12 @@
    | 5  | BaySP |   lines changed: 438    (18%) |    commits:       45     (13%) |
 
 
-* สรุป Line change และ จำนวน commit ของ Code
+### สรุป Line change และ จำนวน commit ของ Code
 
    | No. | Name | Line Change (%) | No. of Commit (%) |
    | --- | --- | --- | ---|
-   | 1  | Thanawat080  |  lines changed: 68397  (20%) |commits:       16     (31%)|
-   | 2  | manussavee | lines changed: 67952  (20%) |  commits:       9      (18%) |
-   | 3  | Pommy |lines changed: 67911  (20%) |commits:       5      (10%) |
-   | 4  | armphanu |lines changed: 69744  (20%) |commits:       12     (24%) |
-   | 5  | BaySP |  lines changed: 67793  (20%) |  commits:       5      (10%) |
+   | 1  | Thanawat080  |  lines changed: 68777  (20%) |commits:       50     (57%)|
+   | 2  | manussavee | lines changed: 67952  (20%) |  commits:       9      (10%) |
+   | 3  | Pommy |lines changed: 67911  (20%) |commits:       5      (6%) |
+   | 4  | armphanu |lines changed: 69744  (20%) |commits:       15     (17%) |
+   | 5  | BaySP |  lines changed: 67793  (20%) |  commits:       5      (6%) |
