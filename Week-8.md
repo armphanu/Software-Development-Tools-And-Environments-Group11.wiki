@@ -1,1 +1,30 @@
 - [Version Services](https://github.com/armphanu/Software-Development-Tools-And-Environments-Group11/wiki/Versioning-Services)
+
+
+
+### สรุปการ build ของทุกวันในสัปดาห์นี้ (2022/03/28 - 2022/04/03)
+| Date    |Build    |Build success|    Build failure |
+| --- | --- | --- | --- |
+| | | | |
+| |  | | |
+
+* สรุป Line change และ จำนวน commit ของ Wiki 
+
+   | No. | Name | Line Change (%) | No. of Commit (%) |
+   | --- | --- | --- | ---|
+   | 1  | Thanawat080  |       lines changed: 528    (22%) |  commits:       93     (27%) |
+   | 2  | manussavee |   lines changed: 469    (19%) |    commits:       110    (32%) |
+   | 3  | Pommy |   lines changed: 424    (21%) | commits:       22     (8%)|
+   | 4  | armphanu |   lines changed: 458    (19%) |  commits:       68     (20%)|
+   | 5  | BaySP |   lines changed: 438    (18%) |    commits:       45     (13%) |
+
+
+* สรุป Line change และ จำนวน commit ของ Code
+
+   | No. | Name | Line Change (%) | No. of Commit (%) |
+   | --- | --- | --- | ---|
+   | 1  | Thanawat080  |  lines changed: 68397  (20%) |commits:       16     (31%)|
+   | 2  | manussavee | lines changed: 67952  (20%) |  commits:       9      (18%) |
+   | 3  | Pommy |lines changed: 67911  (20%) |commits:       5      (10%) |
+   | 4  | armphanu |lines changed: 69744  (20%) |commits:       12     (24%) |
+   | 5  | BaySP |  lines changed: 67793  (20%) |  commits:       5      (10%) |
