@@ -1,4 +1,5 @@
-### semantic version เลข version นั้นจะประกอบไปด้วย 3 ส่วนหลักคือ Major.Minor.Patch
+## semantic version 
+> เลข version นั้นจะประกอบไปด้วย 3 ส่วนหลักคือ Major.Minor.Patch
 * โดยหลักนี้กลุ่มเราใช้เลข build numberมาใช้ versioning  กำหนดให้ทั้ง version ของ image ทั้ง front-end และ back-end เหมือนกัน ที่ทำแบบนี้เพราะว่าง่ายต่อการจัดการเพราะเมื่อมีการเปลี่ยน version ก็เปลี่ยนทั้งคู่ไปเลยไม่ต้องมาดูแยกกัน 
 
 ### Major (Breaking change)
