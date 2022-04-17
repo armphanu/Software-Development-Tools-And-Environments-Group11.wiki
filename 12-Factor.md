@@ -31,3 +31,27 @@
 - ควรแยกพวก Admin tools หรือ Server ต่าง ๆ แต่ถ้ามีอะไรที่มันจำเป็นต้องใช้ร่วมกัน ก็ใช้ได้ แต่เมื่อใช้เสร็จก็ควรที่จะแยก หรือลบทิ้งไป
 
 ## 12 Factor with Docker
+1. Codebase
+- กำหนด Git Versioning
+2. Dependencies
+- ประกาศ Dependencies ใน package.json
+3. Config
+- กำหนด Config ต่างๆใน environment
+4. External services
+- การบริการภายนอกที่แอปพลิเคชันใช้คือฐานข้อมูล
+5. Build, Release and Run
+- เฟส build release run จะต้องแยกจากกันโดยจะใช้ pipeline ของ docker ในการพัฒนาทั้งหมด
+6. Process
+- ควรเก็บเฉพาะข้อมูลที่จำเป็นเท่านั้น
+7. Port binding
+- กำหนด port ที่ต้องการจะ map
+8. Concurrency
+- มี Process Model แบบเดียวคือ Http Server
+9. Disposability
+- ควรใช้ image ที่สามารถรวมเข้ากับไฟล์ Docker-compose ของแอพพลิเคชั่นได้อย่างง่ายดาย 
+10. Dev/prod parity
+- environment ควรให้มีความใกล้เคียงกันมากที่สุด
+11. Logs
+- ควรจัดการให้เป็นลำดับเวลาและอยู่ในรูปของตัวอักษร
+12. Admin process
+- ควรแยกพวก Admin tools หรือ Server ต่าง ๆ แต่ถ้ามีอะไรที่มันจำเป็นต้องใช้ร่วมกัน ก็ใช้ได้ แต่เมื่อใช้เสร็จก็ควรที่จะแยก หรือลบทิ้งไป
