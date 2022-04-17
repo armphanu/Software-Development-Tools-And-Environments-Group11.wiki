@@ -8,9 +8,9 @@
    > * ผู้ใช้ทำการกรอกข้อความที่ต้องการส่งด้านล่างโพสเพื่อโต้ตอบโพสด้วยข้อความและกดรูปจดหมายเพื่อส่ง
 * ### UI flow
    ### Home Page
-   ![ui flow](https://www.img.in.th/images/fbdc8860b6fc58a37befa97de1765c64.png)
+   ![ui flow](https://imgz.io/images/2022/04/17/State_1_12.png)
    ### Post Information Page
-   ![ui flow](https://www.img.in.th/images/0fc9107c86cde29b039cee9a93fd8ff7.png)
+   ![ui flow](https://imgz.io/images/2022/04/17/Post_State_1_1.png)
 * ### Acceptance test
    | case no | case name | case description | input description (optional) | expected result |
    | --- | --- | --- | ---| -- |
