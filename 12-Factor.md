@@ -45,6 +45,10 @@
 - ควรเก็บเฉพาะข้อมูลที่จำเป็นเท่านั้น
 7. Port binding
 - กำหนด port ที่ต้องการจะ map
+
+ ![port](https://imgz.io/images/2022/04/17/unknown.png)
+
+
 8. Concurrency
 - มี Process Model แบบเดียวคือ Http Server
 9. Disposability
