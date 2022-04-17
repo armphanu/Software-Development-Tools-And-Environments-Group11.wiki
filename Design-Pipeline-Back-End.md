@@ -1,6 +1,6 @@
 # Backend
 
-![back](https://www.img.in.th/images/fda80ce86782a0577c412c03f8695687.png)
+![back](https://www.img.in.th/images/572608eecbfe34573b77e121b84b9669.png)
 ### Pull Code
 
     stages {
@@ -45,35 +45,47 @@
 ### Deploy
        stage('deploy') {
             steps {
-                script{
-                    def remote = [:]
-                    remote.name = "root"
-                    remote.host = '159.223.45.216'
-                    remote.user = 'root'
-                    remote.password = 'xitgmLwmp12q'
-                    remote.allowAnyHosts = true
-                    sshCommand remote: remote, command: "git clone -b matching_post https://github.com/armphanu/Software-Development-Tools-And-Environments-Group11.git"
-                    sshCommand remote: remote, command: "docker-compose -f Software-Development-Tools-And-Environments-Group11/docker-compose-build.yml build backtend"
-                    sshCommand remote: remote, command: "docker-compose -f Software-Development-Tools-And-Environments-Group11/docker-compose-deploy.yml up -d backtend"
-                    sshCommand remote: remote, command: "rm -r Software-Development-Tools-And-Environments-Group11"
-
-                }
-            }
-            post{
-                failure{
+                withCredentials([
+                usernamePassword(credentialsId: 'team11-frontend', passwordVariable: 'password', usernameVariable: 'userName'), 
+                string(credentialsId: 'host_back-team11', variable: 'host'), string(credentialsId: 'name-team11', variable: 'name'), 
+                usernamePassword(credentialsId: 'docker-hub-team11', passwordVariable: 'dockerpassword', usernameVariable: 'dockerusername')]){
                     script{
-                        def testing = build job: "team-11-frontend"
-                        sh '$testing.getNumber()'
-                    }
-                    withCredentials([gitUsernamePassword(credentialsId: '7882d410-36db-40f1-9bd4-80675b0f5556', gitToolName: 'git-tool')]) {
-                    sh 'git tag -d ' + '1.0.'+ $testing.getNumber()
-                    }
+                        def remote = [:]
+                        remote.name = name
+                        remote.host = host
+                        remote.user = userName
+                        remote.password = password
+                        remote.allowAnyHosts = true
+                        sshCommand remote: remote, command: "git clone -b matching_post https://github.com/armphanu/Software-Development-Tools-And-Environments-Group11.git"
+                        sshCommand remote: remote, command: "docker-compose -f Software-Development-Tools-And-Environments-Group11/docker-compose-build.yml build backtend"
                         
+                        
+                        sshCommand remote: remote, command: "docker login -u $dockerusername -p $dockerpassword"
+                        sshCommand remote: remote, command: "docker push armphanu/team-11-backend:1.0.0"
+                              
+                        sshCommand remote: remote, command: "docker pull armphanu/team-11-backend:1.0.0"
+                        sshCommand remote: remote, command: "docker-compose -f Software-Development-Tools-And-Environments-Group11/docker-compose-deploy.yml up -d backtend"
+                        sshRemove remote: remote, path: "Software-Development-Tools-And-Environments-Group11"
+                        sshCommand remote: remote, command: "docker logout"
+
+                    }
                 }
+
             }
         }
 
-ทำการ deploy โดยใช้ docker โดยถ้า deploy ไม่สำเร็จจะลบ tag ที่สร้างจาก font-end ด้วย
+ทำการ deploy โดยใช้ docker โดยการ deploy นั้นจะทำการ push image ขึ้น docker hub ก่อนแล้ว ค่อย pull มา deploy
+
+### Docker test
+       stage('Docker test') {
+            steps {
+                 sh '''cd back-end
+                npm test --e2e.test.js'''
+            }
+        }
+    }
+ทำการ เทส ว่า docker ที่ deploy ไปในฝั้ง backend นั้นเรียกใช้ api ได้จริงๆไหม
+
 ### Notification
        stage('Notification') {
             steps {
@@ -132,4 +144,3 @@
         }
     }
 ทำการ generate test report ที่เป็น HTML ของ component test
-
