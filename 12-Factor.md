@@ -33,6 +33,9 @@
 ## 12 Factor with Docker
 1. Codebase
 - กำหนด Git Versioning
+
+ ![port](https://imgz.io/images/2022/04/17/unknown.png)
+
 2. Dependencies
 - ประกาศ Dependencies ใน package.json
 3. Config
@@ -47,7 +50,6 @@
 - กำหนด port ที่ต้องการจะ map
 
  ![port](https://imgz.io/images/2022/04/17/unknown.png)
-
 
 8. Concurrency
 - มี Process Model แบบเดียวคือ Http Server
