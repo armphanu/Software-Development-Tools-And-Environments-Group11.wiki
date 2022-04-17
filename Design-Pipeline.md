@@ -1,6 +1,6 @@
 # Frontend
 
-![front](https://www.img.in.th/images/83d8ce556e2f0ef7319e23f1d393221f.png)
+![front](https://www.img.in.th/images/e1dcfb6804e7c5e852cd2c161cd94fa3.png)
 ### Pull Code
 
     stages {
@@ -69,20 +69,32 @@
 
 ### Deploy
         stage('Deploy') {
-             steps {
-                script{
-                    def remote = [:]
-                    remote.name = "root"
-                    remote.host = '159.65.12.177'
-                    remote.user = 'root'
-                    remote.password = 'xitgmLwmp12q'
-                    remote.allowAnyHosts = true
-                    sshCommand remote: remote, command: "git clone -b matching_post https://github.com/armphanu/Software-Development-Tools-And-Environments-Group11.git"
-                    sshCommand remote: remote, command: "docker-compose -f Software-Development-Tools-And-Environments-Group11/docker-compose-build.yml build frontend"
-                    sshCommand remote: remote, command: "docker-compose -f Software-Development-Tools-And-Environments-Group11/docker-compose-deploy.yml up -d frontend"
-                    sshCommand remote: remote, command: "rm -r Software-Development-Tools-And-Environments-Group11"
+            steps {
+                withCredentials([
+                usernamePassword(credentialsId: 'team11-frontend', passwordVariable: 'password', usernameVariable: 'userName'), 
+                string(credentialsId: 'host-team11', variable: 'host'), string(credentialsId: 'name-team11', variable: 'name'), 
+                usernamePassword(credentialsId: 'docker-hub-team11', passwordVariable: 'dockerpassword', usernameVariable: 'dockerusername')]){
+                    script{
+                        def remote = [:]
+                        remote.name = name
+                        remote.host = host
+                        remote.user = userName
+                        remote.password = password
+                        remote.allowAnyHosts = true
+                        sshCommand remote: remote, command: "git clone -b matching_post https://github.com/armphanu/Software-Development-Tools-And-Environments-Group11.git"
+                        sshCommand remote: remote, command: "docker-compose -f Software-Development-Tools-And-Environments-Group11/docker-compose-build.yml build frontend"
+                        
+                        
+                        sshCommand remote: remote, command: "docker login -u $dockerusername -p $dockerpassword"
+                        sshCommand remote: remote, command: "docker push armphanu/team-11-frontend:1.0.0"
+                           
+                        sshCommand remote: remote, command: "docker pull armphanu/team-11-frontend:1.0.0"
+                        sshCommand remote: remote, command: "docker-compose -f Software-Development-Tools-And-Environments-Group11/docker-compose-deploy.yml up -d frontend"
+                        sshRemove remote: remote, path: "Software-Development-Tools-And-Environments-Group11"
 
+                    }
                 }
+
             }
             post{
                 failure{
@@ -94,7 +106,18 @@
             }
         }
 
-ทำการ deploy โดยใช้ docker โดยถ้า deploy ไม่สำเร็จ จะทำการลบ tag
+ทำการ deploy โดยใช้ docker โดยถ้า deploy ไม่สำเร็จ จะทำการลบ tag  โดยการ จะทำการ push image เข้า docker hub ก่อนแล้ว ค่อย pull มา deploy
+### Docker test
+       stage('Docker test') {
+            steps {
+                 sh '''cd front-end
+                 npm run e2e_test'''
+            }
+        }
+    }
+
+test ว่าdocker ที่ deploy ไปใช้ได้จริงๆไหม โดยเทสแบบ e2e เทส
+
 ### Notification
        stage('Notification') {
             steps {
