@@ -1,3 +1,4 @@
+## 12 Factor
 1. Codebase
 - ควรจะใช้ Codebase เดียวกัน Repo เดียวกัน หรือหนึ่ง Microservice หนึ่ง Repo และหนึ่ง Codebase ควรที่จะสามารถ Deploy ได้ตั้งแต่ Non-prod ไปจนถึง Prod
 2. Dependencies
@@ -28,3 +29,5 @@
 - Log ควรจัดการให้เป็นลำดับเวลาและอยู่ในรูปของตัวอักษร
 12. Admin process
 - ควรแยกพวก Admin tools หรือ Server ต่าง ๆ แต่ถ้ามีอะไรที่มันจำเป็นต้องใช้ร่วมกัน ก็ใช้ได้ แต่เมื่อใช้เสร็จก็ควรที่จะแยก หรือลบทิ้งไป
+
+## 12 Factor with Docker
